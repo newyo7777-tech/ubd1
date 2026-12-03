@@ -135,17 +135,35 @@ h1:has(.abbr){line-height:1.42}
 <section class="slide light" data-t="도입">
   <div style="font-size:20px;font-weight:800;color:#047857;margin-bottom:6px">이 발표가 답하려는 질문</div>
   <h2 style="font-size:54px">전기차가 내연기관을 <span class="bev">100%</span> 대체할까?</h2>
-  <p class="sub">2026년, 세 가지 힘이 서로 다른 방향으로 작용하고 있다</p>
-  <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:28px;--pad:1">
-    <div class="card bar-ice" style="padding:36px 30px"><div class="num big ice">2035</div><h3 style="margin-top:14px">탄소중립 규제 압박</h3><p>EU 2035년 내연기관 신차 판매 금지<br>100년 내연기관 체제의 종료 시계</p><p style="margin-top:12px"><span class="tag t-ice">CO₂ 93.6 g/km</span><span class="tag t-ice">€95 / g 벌금</span></p><p style="margin-top:10px;font-size:16px;font-weight:700;color:#C2410C">규제 → “대체한다”</p></div>
-    <div class="card bar-bev" style="padding:36px 30px"><div class="num big bev">$7,500</div><h3 style="margin-top:14px">전기차 캐즘 · 보조금 축소</h3><p>미국 연방 세액공제 축소·종료<br>중국 NEV 구매세 면제 한도 절반</p><p style="margin-top:12px"><span class="tag t-bev">수요 정체</span><span class="tag t-bev">가격 경쟁</span></p><p style="margin-top:10px;font-size:16px;font-weight:700;color:#0E7490">시장 → “아직 아니다”</p></div>
-    <div class="card bar-hyb" style="padding:36px 30px"><div class="num big hyb">1,000<span style="font-size:44px">km+</span></div><h3 style="margin-top:14px">HEV·EREV 부상과 안전 이슈</h3><p>과도기 파워트레인 재평가<br>지하주차장 화재로 안전 신뢰 쟁점화</p><p style="margin-top:12px"><span class="tag t-hyb">멀티 파워트레인</span><span class="tag t-ice">화재 안전</span></p><p style="margin-top:10px;font-size:16px;font-weight:700;color:#047857">대안 → “함께 간다”</p></div>
-  </div>
+  <p class="sub">규제는 전환을 밀고, 시장은 주춤한다 — 세 가지 세부 질문으로 나눠 답한다</p>
+  <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:28px">
+    <div class="card bar-hyb" style="padding:30px 30px 26px">
+      <div style="font-size:17px;font-weight:900;color:#047857">Q1</div>
+      <h3 style="font-size:27px;margin:6px 0 16px">한 가지 파워트레인으로 충분할까?</h3>
+      <div class="num big hyb">~30<span style="font-size:36px">%</span></div>
+      <p style="margin-top:12px;color:#334155">2026년 신차 중 전기차(BEV+PHEV) 비중 전망.<br>나머지 약 70%는 여전히 엔진을 단다</p>
+      <div style="display:flex;justify-content:space-between;margin-top:18px;padding-top:14px;border-top:1px solid #E2E8F0;font-size:15px;color:#475569"><span>근거 11~14p</span><b style="color:#047857">답 → 15p ①</b></div>
+    </div>
+    <div class="card bar-bev" style="padding:30px 30px 26px">
+      <div style="font-size:17px;font-weight:900;color:#0E7490">Q2</div>
+      <h3 style="font-size:27px;margin:6px 0 16px">산업의 가치는 어디로 이동하나?</h3>
+      <div class="num big bev">30~40<span style="font-size:36px">%</span></div>
+      <p style="margin-top:12px;color:#334155">전기차 원가 중 배터리 비중.<br>기계 부품에서 배터리·반도체·SW로</p>
+      <div style="display:flex;justify-content:space-between;margin-top:18px;padding-top:14px;border-top:1px solid #E2E8F0;font-size:15px;color:#475569"><span>근거 4·6·7·12p</span><b style="color:#0E7490">답 → 15p ②</b></div>
+    </div>
+    <div class="card bar-ice" style="padding:30px 30px 26px">
+      <div style="font-size:17px;font-weight:900;color:#C2410C">Q3</div>
+      <h3 style="font-size:27px;margin:6px 0 16px">대중화의 조건은 무엇인가?</h3>
+      <div class="num big ice">가격·안전<span style="font-size:36px"></span></div>
+      <p style="margin-top:12px;color:#334155">캐즘을 넘는 두 열쇠:<br>내연기관과 같은 가격, 화재에 대한 신뢰</p>
+      <div style="display:flex;justify-content:space-between;margin-top:18px;padding-top:14px;border-top:1px solid #E2E8F0;font-size:15px;color:#475569"><span>근거 9·10p</span><b style="color:#C2410C">답 → 15p ③</b></div>
+    </div>
+    </div>
   <div class="goal" style="margin-top:40px;padding:36px 40px;display:flex;gap:30px;align-items:center">
     <div style="flex:none;font-size:17px;font-weight:800;color:var(--hyb);border:2px solid var(--hyb);border-radius:10px;padding:10px 14px">발표 목표</div>
     <div style="flex:1">구동 원리·탄소·안전·시장 데이터로<br>전환이 <span class="ice">‘완전한 교체’</span>인지 <span class="hyb">‘점진적 다원화’</span>인지 판단한다</div><div style="flex:none;font-size:17px;color:#94A3B8;text-align:right">답은<br><b style="color:#F8FAFC;font-size:22px">15p</b></div>
   </div>
-  <div class="pg">02</div><div class="src">출처: IEA Global EV Outlook 2026 · European Commission (Regulation (EU) 2019/631, 2023/851)</div>
+  <div class="pg">02</div><div class="src">출처: IEA Global EV Outlook 2026 · BloombergNEF (BNEF) Battery Outlook</div>
 </section>
 
 <!-- 03 ICE -->
@@ -445,9 +463,9 @@ h1:has(.abbr){line-height:1.42}
   <h2>시장·산업적 핵심 시사점</h2>
   <p class="sub">Q. 전기차가 내연기관을 100% 대체할까? → <b style="color:#F8FAFC">A. 아니다, 함께 가며 점진적으로 옮겨 간다</b></p>
   <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:24px">
-    <div class="card bar-hyb"><div class="num hyb big">01</div><h3 style="margin-top:14px">멀티 파워트레인</h3><p>100% BEV 일방향 → <b class="hyb">유연성 · 혼류 생산</b>이 생존 조건</p></div>
-    <div class="card bar-bev"><div class="num bev big">30~40<span style="font-size:40px">%</span></div><h3 style="margin-top:14px">가치사슬 이동</h3><p>기계 부품 → <b class="bev">배터리(차량 원가 30~40%)</b> · 전력반도체 · SDV</p></div>
-    <div class="card bar-ice"><div class="num big" style="color:#F8FAFC">=</div><h3 style="margin-top:14px">대중화 임계점</h3><p><b class="bev">가격 동등성(Price Parity)</b> + <b class="ice">화재 안전 신뢰</b></p></div>
+    <div class="card bar-hyb"><div class="num hyb big">01</div><h3 style="margin-top:14px"><span class="tag t-hyb" style="font-size:14px;vertical-align:middle">Q1 답</span> 멀티 파워트레인</h3><p>100% BEV 일방향 → <b class="hyb">유연성 · 혼류 생산</b>이 생존 조건</p></div>
+    <div class="card bar-bev"><div class="num bev big">30~40<span style="font-size:40px">%</span></div><h3 style="margin-top:14px"><span class="tag t-bev" style="font-size:14px;vertical-align:middle">Q2 답</span> 가치사슬 이동</h3><p>기계 부품 → <b class="bev">배터리(차량 원가 30~40%)</b> · 전력반도체 · SDV</p></div>
+    <div class="card bar-ice"><div class="num big" style="color:#F8FAFC">=</div><h3 style="margin-top:14px"><span class="tag t-ice" style="font-size:14px;vertical-align:middle">Q3 답</span> 대중화 임계점</h3><p><b class="bev">가격 동등성(Price Parity)</b> + <b class="ice">화재 안전 신뢰</b></p></div>
   </div>
   <div style="margin-top:34px;border-radius:20px;padding:34px 40px;background:linear-gradient(90deg,rgba(249,115,22,.16),rgba(16,185,129,.16),rgba(6,182,212,.16));border:2px solid #10B981">
     <div style="font-size:17px;font-weight:800;color:#6EE7B7;margin-bottom:10px">최종 결론</div>
