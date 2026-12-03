@@ -59,6 +59,9 @@ svg text{font-family:"Noto Sans KR",sans-serif}
 svg .n{font-family:Archivo,"Noto Sans KR",sans-serif;font-weight:800}
 .goal{border-radius:18px;padding:30px 36px;background:var(--navy);color:var(--white);font-size:30px;font-weight:700;line-height:1.45}
 .s6 .card{padding:34px 32px;min-height:300px}.s6 .tag{font-size:19px;padding:9px 16px;margin:0 8px 12px 0}.s6 h3{font-size:28px;margin-bottom:20px}
+.abbr{position:relative;display:inline-block}
+.abbr small{position:absolute;left:50%;top:100%;transform:translateX(-50%);margin-top:-4px;font:700 19px/1.2 Archivo,sans-serif;letter-spacing:.01em;white-space:nowrap}
+h1:has(.abbr){line-height:1.42}
 .chev{font-size:30px;color:var(--mute);align-self:center}
 /* nav */
 #nav{position:relative;height:calc(60px + env(safe-area-inset-bottom,0px));padding:0 max(16px,env(safe-area-inset-right,0px)) env(safe-area-inset-bottom,0px) max(16px,env(safe-area-inset-left,0px));display:flex;align-items:center;gap:12px;background:#020617;border-top:1px solid #1E293B}
@@ -121,9 +124,8 @@ svg .n{font-family:Archivo,"Noto Sans KR",sans-serif;font-weight:800}
   </svg>
   <div style="position:relative;max-width:1180px">
     <div style="display:flex;gap:10px;margin-bottom:26px"><span class="tag t-ice">ICE 내연기관차</span><span class="tag t-hyb">HEV · PHEV · EREV</span><span class="tag t-bev">BEV 전기차</span></div>
-    <h1>내연기관차<span class="ice">(ICE)</span> vs 전기차<span class="bev">(BEV)</span><br>심층 비교 분석</h1>
+    <h1>내연기관차<span class="ice abbr">(ICE)<small>Internal Combustion Engine</small></span> vs 전기차<span class="bev abbr">(BEV)<small>Battery Electric Vehicle</small></span><br>심층 비교 분석</h1>
     <p style="font-size:28px;margin:22px 0 0;color:#CBD5E1;font-weight:500">구동 원리와 안전 이슈부터 2026 글로벌 시장·산업 전략까지</p>
-    <p style="font-size:20px;margin:16px 0 0;color:#94A3B8;line-height:1.6"><b class="ice">ICE</b> = <b style="color:#F8FAFC">I</b>nternal <b style="color:#F8FAFC">C</b>ombustion <b style="color:#F8FAFC">E</b>ngine (내연기관) &nbsp;·&nbsp; <b class="bev">BEV</b> = <b style="color:#F8FAFC">B</b>attery <b style="color:#F8FAFC">E</b>lectric <b style="color:#F8FAFC">V</b>ehicle (배터리 전기차)</p>
   </div>
   <div style="position:absolute;left:80px;bottom:60px;font-size:18px;color:#94A3B8">AI 활용 교양 · 10분 발표 · 2026</div>
   <div class="src">데이터 기준: IEA Global EV Outlook 2026 외 공식 통계</div>
