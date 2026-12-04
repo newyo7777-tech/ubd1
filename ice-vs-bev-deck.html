@@ -139,38 +139,20 @@ h1:has(.abbr){line-height:1.42}
 </section>
 
 <!-- 02 INTRO -->
-<section class="slide light" data-t="질문·목표">
-  <div style="font-size:20px;font-weight:800;color:#047857;margin-bottom:6px">이 발표가 답하려는 질문</div>
-  <h2 style="font-size:52px">공학적으로, 전기차는 내연기관보다 <span class="bev">나은 동력 시스템</span>인가?</h2>
-  <p class="sub">시장·가격이 아니라 에너지를 바꾸고, 전달하고, 저장하는 방식으로 비교한다</p>
-  <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:28px">
-    <div class="card bar-bev" style="padding:30px 30px 26px">
-      <div style="font-size:17px;font-weight:900;color:#0E7490">Q1 · 효율</div>
-      <h3 style="font-size:27px;margin:6px 0 16px">에너지를 얼마나 잘 쓰나?</h3>
-      <div class="num big bev">×3<span style="font-size:36px"></span></div>
-      <p style="margin-top:12px;color:#334155">연료(전기) 에너지 중 바퀴까지 가는 비율<br>ICE 20~35% vs BEV 80~90%</p>
-      <div style="display:flex;justify-content:space-between;margin-top:18px;padding-top:14px;border-top:1px solid #E2E8F0;font-size:15px;color:#475569"><span>근거 6·7·14p</span><b style="color:#0E7490">답 → 15p</b></div>
-    </div>
-    <div class="card bar-hyb" style="padding:30px 30px 26px">
-      <div style="font-size:17px;font-weight:900;color:#047857">Q2 · 구조</div>
-      <h3 style="font-size:27px;margin:6px 0 16px">얼마나 단순한가?</h3>
-      <div class="num big hyb">1/3<span style="font-size:36px"></span></div>
-      <p style="margin-top:12px;color:#334155">부품 수: ICE 2~3만 개 vs BEV 약 1만 개<br>다단 변속기 vs 1단 감속기</p>
-      <div style="display:flex;justify-content:space-between;margin-top:18px;padding-top:14px;border-top:1px solid #E2E8F0;font-size:15px;color:#475569"><span>근거 3·4·5·13p</span><b style="color:#047857">답 → 15p</b></div>
-    </div>
-    <div class="card bar-ice" style="padding:30px 30px 26px">
-      <div style="font-size:17px;font-weight:900;color:#C2410C">Q3 · 저장·안전</div>
-      <h3 style="font-size:27px;margin:6px 0 16px">에너지를 가볍고 안전하게 싣나?</h3>
-      <div class="num big ice">1/20<span style="font-size:36px"></span></div>
-      <p style="margin-top:12px;color:#334155">바퀴 기준 에너지 밀도: 배터리는 휘발유의 약 1/20<br>충전 시간 · 저온 성능 · 열폭주</p>
-      <div style="display:flex;justify-content:space-between;margin-top:18px;padding-top:14px;border-top:1px solid #E2E8F0;font-size:15px;color:#475569"><span>근거 8~12p</span><b style="color:#C2410C">답 → 15p</b></div>
-    </div>
-    </div>
-  <div class="goal" style="margin-top:40px;padding:36px 40px;display:flex;gap:30px;align-items:center">
-    <div style="flex:none;font-size:17px;font-weight:800;color:var(--hyb);border:2px solid var(--hyb);border-radius:10px;padding:10px 14px">발표 목표</div>
-    <div style="flex:1">구동 · 효율 · 에너지 저장 · 안전을 <span class="bev">공학 지표</span>로 비교해<br>전기차의 <span class="hyb">우위</span>와 <span class="ice">남은 과제</span>를 규명한다</div><div style="flex:none;font-size:17px;color:#94A3B8;text-align:right">답은<br><b style="color:#F8FAFC;font-size:22px">15p</b></div>
+<section class="slide light" data-t="발표 목적">
+  <div style="font-size:20px;font-weight:800;color:#047857;margin-bottom:8px">이 발표가 답하려는 질문</div>
+  <h2 style="font-size:58px">전기차는 내연기관을 <span class="bev">완전히</span> 대체할 수 있을까?</h2>
+  <div style="margin-top:36px;background:#0F172A;color:#F8FAFC;border-radius:22px;padding:58px 60px;position:relative;overflow:hidden">
+    <div style="position:absolute;left:0;top:0;bottom:0;width:10px;background:linear-gradient(#06B6D4,#10B981,#F97316)"></div>
+    <div style="font-size:19px;font-weight:800;color:#6EE7B7;margin-bottom:14px">발표 목적</div>
+    <div style="font-size:46px;font-weight:800;line-height:1.4;letter-spacing:-.02em">전기차의 <span class="bev">공학적 장점</span>과 <span class="ice">한계</span>를 데이터로 비교해,<br>전기차가 맡을 분야와 <span class="ice">내연기관이 남을 분야</span>를 가려낸다</div>
   </div>
-  <div class="pg">02</div><div class="src">출처: U.S. DOE / EPA (fueleconomy.gov) · SAE International · 한국자동차연구원(KATECH)</div>
+  <div style="margin-top:22px">
+    <div style="display:grid;grid-template-columns:200px 1fr;gap:24px;align-items:baseline;padding:22px 0;border-bottom:1px solid #E2E8F0"><b style="font-size:20px;color:#0E7490">무엇을 비교하나</b><div style="font-size:24px;font-weight:500">구동 원리 · 효율 · 에너지 저장 · 안전 · 제조 · 탄소</div></div>
+    <div style="display:grid;grid-template-columns:200px 1fr;gap:24px;align-items:baseline;padding:22px 0;border-bottom:1px solid #E2E8F0"><b style="font-size:20px;color:#047857">어떻게 비교하나</b><div style="font-size:24px;font-weight:500">시장·가격이 아닌 공학 지표 — 효율(%) · 에너지 밀도(Wh/kg) · 충전 전력(kW) · 온도(℃) · CO₂(t)</div></div>
+    <div style="display:grid;grid-template-columns:200px 1fr;gap:24px;align-items:baseline;padding:22px 0;border-bottom:1px solid #E2E8F0"><b style="font-size:20px;color:#C2410C">어디에 도착하나</b><div style="font-size:24px;font-weight:500"><b>완전 대체가 아닌 용도별 분담</b> <span style="color:#64748B;font-size:20px">→ 결론 15p</span></div></div>
+  </div>
+  <div class="pg">02</div><div class="src">출처: U.S. DOE / EPA · SAE International · IEA Global EV Outlook 2026</div>
 </section>
 
 <!-- 03 ICE -->
