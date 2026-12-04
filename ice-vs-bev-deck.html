@@ -539,8 +539,8 @@ $('#gearB').setAttribute('d',gear(52,9,14));
 // slide 3: four-stroke
 {
 const st=[
- {n:'① 흡입',d:'흡기밸브 열림 · 피스톤 하강',py:190,iv:1,ev:0,dir:1,mix:'#FED7AA'},
- {n:'② 압축',d:'밸브 모두 닫힘 · 피스톤 상승',py:70,iv:0,ev:0,dir:-1,mix:'#FDBA74'},
+ {n:'① 흡입',d:'피스톤 하강 → 공기(+연료) 빨아들임',py:190,iv:1,ev:0,dir:1,mix:'#FED7AA'},
+ {n:'② 압축',d:'밸브 닫힘 · 혼합기를 작게 압축',py:70,iv:0,ev:0,dir:-1,mix:'#FDBA74'},
  {n:'③ 폭발 (동력)',d:'점화/압축열 폭발 · 강제 하강',py:180,iv:0,ev:0,dir:1,mix:'#F97316',hot:1},
  {n:'④ 배기',d:'배기밸브 열림 · 피스톤 상승',py:80,iv:0,ev:1,dir:-1,mix:'#94A3B8'}];
 let s='';
@@ -556,6 +556,7 @@ st.forEach((k,i)=>{
  <g stroke="${k.iv?HYB:'#64748B'}" stroke-width="5"><line x1="134" y1="${k.iv?86:70}" x2="134" y2="${k.iv?116:100}"/><line x1="118" y1="${k.iv?116:100}" x2="150" y2="${k.iv?116:100}"/></g>
  <g stroke="${k.ev?ICE:'#64748B'}" stroke-width="5"><line x1="214" y1="${k.ev?86:70}" x2="214" y2="${k.ev?116:100}"/><line x1="198" y1="${k.ev?116:100}" x2="230" y2="${k.ev?116:100}"/></g>
  <text x="122" y="94" text-anchor="end" font-size="13" fill="#94A3B8">흡기</text><text x="226" y="94" font-size="13" fill="#94A3B8">배기</text>
+ ${k.iv?'<path d="M134 122v28" stroke="#10B981" stroke-width="4"/><path d="M126 146l8 12 8-12z" fill="#10B981"/><text x="174" y="190" text-anchor="middle" font-size="17" font-weight="900" fill="#FFEDD5">공기 + 연료</text><text x="174" y="210" text-anchor="middle" font-size="13" font-weight="700" fill="#FED7AA">(디젤·GDI는 공기만)</text>':''}
  ${k.hot?'<path d="M174 104l8 18 18-6-10 16 16 10-20 2 2 20-14-14-14 14 2-20-20-2 16-10-10-16 18 6z" fill="#FDE047"/>':''}
  <rect x="100" y="${k.py+50}" width="148" height="44" rx="4" fill="#E2E8F0"/>
  <line x1="174" y1="${k.py+94}" x2="${k.dir>0?196:152}" y2="360" stroke="#E2E8F0" stroke-width="10" stroke-linecap="round"/>
