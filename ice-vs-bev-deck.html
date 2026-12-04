@@ -237,7 +237,7 @@ h1:has(.abbr){line-height:1.42}
       <div class="card" style="padding:16px 20px"><b class="bev">③ 모터</b> <span style="font-size:17px">고정자 회전자기장 ↔ 회전자 인력·척력</span></div>
       <div class="card" style="padding:16px 20px"><b class="bev">④ 감속기</b> <span style="font-size:17px">1단 · 토크 증폭 후 바퀴 전달</span></div>
       <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:6px">
-        <div class="card" style="background:#0F172A;color:#F8FAFC;border:0;padding:18px"><div class="num bev" style="font-size:44px;line-height:1">~1만<span style="font-size:20px">개</span></div><div style="font-size:15px;margin-top:6px">부품 수 · ICE의 <b>1/3</b></div></div>
+        <div class="card" style="background:#0F172A;color:#F8FAFC;border:0;padding:18px"><div class="num bev" style="font-size:44px;line-height:1">~1만<span style="font-size:20px">개</span></div><div style="font-size:15px;margin-top:6px">부품 수 (ICE 2~3만)</div></div>
         <div class="card" style="background:#0F172A;color:#F8FAFC;border:0;padding:18px"><div class="num bev" style="font-size:36px;line-height:1">15~20k</div><div style="font-size:15px;margin-top:6px">모터 최고 RPM</div></div>
       </div>
       <div style="font-size:17px;font-weight:700;color:#0E7490">연소 과정 없는 직접 회전운동</div>
@@ -255,7 +255,7 @@ h1:has(.abbr){line-height:1.42}
       <thead><tr><th style="width:190px;color:#94A3B8">비교 항목</th><th class="ice">ICE 내연기관</th><th class="bev">BEV 전기차</th></tr></thead>
       <tbody>
         <tr><td><b>① 운동 변환</b></td><td>다단계 <b class="ice">직선 → 회전</b><br><span style="font-size:15px;color:#94A3B8">피스톤 · 커넥팅로드 · 크랭크축</span></td><td><b class="bev">직접 회전</b><br><span style="font-size:15px;color:#94A3B8">모터 축이 곧 회전 출력</span></td></tr>
-        <tr><td><b>② 동력 연속성</b></td><td>4행정 중 <b class="ice">1회 폭발</b> · 진동</td><td><b class="bev">360° 연속 토크</b> · 무진동</td></tr>
+        <tr><td><b>② 동력 연속성</b></td><td><b class="ice">간헐적 폭발</b> · 다기통·플라이휠로 평활화</td><td><b class="bev">연속 토크</b> · 전자기력 회전</td></tr>
         <tr><td><b>③ 변속기</b></td><td><span class="num ice" style="font-size:30px">6~10</span>단 다단 변속기</td><td><span class="num bev" style="font-size:30px">1</span>단 감속기</td></tr>
         <tr><td><b>④ 4륜구동</b></td><td>기계식 <b class="ice">프로펠러 샤프트</b></td><td>앞·뒤 <b class="bev">듀얼 모터</b> 독립 제어</td></tr>
       </tbody>
@@ -271,30 +271,30 @@ h1:has(.abbr){line-height:1.42}
 
 <!-- 06 EFFICIENCY -->
 <section class="slide light" data-t="효율·핵심기술">
-  <h2>에너지 변환 효율: 전기차가 <span class="bev">약 3배</span></h2>
+  <h2>에너지 변환 효율: <span class="ice">ICE 20~35%</span> vs <span class="bev">BEV 80~90%</span></h2>
   <p class="sub">연료(전력)의 에너지 중 바퀴까지 전달되는 비율 (Tank/Battery-to-Wheel)</p>
   <svg id="eff" width="1440" height="250" viewBox="0 0 1440 250"></svg>
   <div class="grid2 s6" style="margin-top:40px">
-    <div class="card bar-ice"><h3 class="ice">ICE 대표 기술 · 효율 짜내기</h3>
+    <div class="card bar-ice"><h3 class="ice">ICE 핵심 기술 · 연소와 배출 제어</h3>
       <span class="tag t-ice">CVVT 가변밸브</span><span class="tag t-ice">GDI 직분사</span><span class="tag t-ice">터보 다운사이징</span><span class="tag t-ice">TWC 삼원촉매</span><span class="tag t-ice">DPF 매연저감</span><span class="tag t-ice">SCR 요소수</span>
-      <p style="margin-top:8px;font-size:17px;color:#475569">열효율 개선 + 배출가스 후처리에 기술 역량 집중</p></div>
-    <div class="card bar-bev"><h3 class="bev">BEV 대표 기술 · 플랫폼과 소프트웨어</h3>
+      <p style="margin-top:8px;font-size:17px;color:#475569">100년 넘게 축적된 연소 기술 · 열효율 40%대 엔진 등장</p></div>
+    <div class="card bar-bev"><h3 class="bev">BEV 핵심 기술 · 배터리와 전력 제어</h3>
       <span class="tag t-bev">E-GMP 전용 플랫폼</span><span class="tag t-bev">800V 초고속 충전 10~20분대</span><span class="tag t-bev">히트펌프</span><span class="tag t-bev">회생제동</span><span class="tag t-bev">V2L</span><span class="tag t-bev">OTA 기반 SDV</span>
-      <p style="margin-top:8px;font-size:17px;color:#475569">충전 속도 · 에너지 회수 · 무선 업데이트로 경쟁</p></div>
+      <p style="margin-top:8px;font-size:17px;color:#475569">충전 속도 · 에너지 회수 · 소프트웨어 제어가 과제</p></div>
   </div>
   <div class="pg">06</div><div class="src">출처: U.S. DOE / EPA (fueleconomy.gov) · IEA Global EV Outlook 2026</div>
 </section>
 
 <!-- 07 TORQUE -->
 <section class="slide dark" data-t="토크·출력">
-  <h2>토크 곡선: 모터는 <span class="bev">0 rpm부터</span> 최대 힘</h2>
+  <h2>토크 특성: 힘을 내는 방식의 차이</h2>
   <p class="sub">회전수(rpm)에 따른 토크·출력 특성 — 각자의 최댓값을 100%로 나타낸 전형적 형태</p>
   <div style="display:grid;grid-template-columns:920px 1fr;gap:36px">
     <svg id="tq" width="920" height="560" viewBox="0 0 920 560"></svg>
     <div style="display:flex;flex-direction:column;gap:16px">
-      <div class="card bar-bev"><h3 class="bev">즉각적인 힘</h3><p>모터는 멈춘 상태(0 rpm)부터 최대 토크 → 출발 가속이 빠르고 매끄럽다</p></div>
-      <div class="card bar-ice"><h3 class="ice">좁은 사용 대역</h3><p>엔진은 약 800~6,500 rpm에서만 쓸 만한 힘 → <b>6~10단 변속기</b>로 대역을 맞춰야 한다</p></div>
-      <div class="card bar-hyb"><h3 class="hyb">넓은 사용 대역</h3><p>모터는 최대 15,000~20,000 rpm까지 회전 → <b>1단 감속기</b>로 충분</p></div>
+      <div class="card bar-bev"><h3 class="bev">모터: 저속에서 강함</h3><p>멈춘 상태(0 rpm)부터 최대 토크 → 출발 가속에 유리 · 고속에서는 토크가 줄어듦</p></div>
+      <div class="card bar-ice"><h3 class="ice">엔진: 중·고속에서 강함</h3><p>약 2,000~4,000 rpm에서 최대 토크 → <b>6~10단 변속기</b>와 조합해 전 속도 영역을 커버 · 장시간 고부하 운전에 강함</p></div>
+      <div class="card bar-hyb"><h3 class="hyb">공통점</h3><p>둘 다 감속·변속 장치로 바퀴에 맞는 힘을 만든다 → 엔진은 <b>다단 변속기</b>, 모터는 <b>1단 감속기</b></p></div>
     </div>
   </div>
   <div class="pg">07</div><div class="src">출처: SAE International · U.S. DOE Vehicle Technologies Office (전형적 특성 곡선, 정규화)</div>
@@ -302,8 +302,8 @@ h1:has(.abbr){line-height:1.42}
 
 <!-- 08 LCA -->
 <section class="slide light" data-t="LCA 탄소">
-  <h2>생애주기(LCA) 탄소: 전기차 <span class="bev">약 43% 절감</span></h2>
-  <p class="sub">중형 승용차 · 20만 km 주행 · 글로벌 평균 전력믹스 기준 누적 배출량 (t CO₂eq)</p>
+  <h2>생애주기(LCA) 탄소: 제조는 <span class="bev">BEV</span>, 주행은 <span class="ice">ICE</span>가 더 많다</h2>
+  <p class="sub">중형 승용차 · 20만 km 주행 · 글로벌 평균 전력믹스 기준 누적 배출량 (t CO₂eq) — 석탄 발전 비중이 높거나 주행거리가 짧으면 격차가 줄어든다</p>
   <div style="display:grid;grid-template-columns:960px 1fr;gap:40px">
     <svg id="lca" width="960" height="560" viewBox="0 0 960 560"></svg>
     <div style="display:flex;flex-direction:column;gap:18px">
@@ -320,8 +320,8 @@ h1:has(.abbr){line-height:1.42}
 
 <!-- 13 PRODUCTION -->
 <section class="slide dark" data-t="제조 공학">
-  <h2>제조 공학: 부품은 <span class="bev">1/3</span>, 공정은 단순하게</h2>
-  <p class="sub">엔진·변속기·연료·배기계가 사라지고 배터리·모터·인버터가 들어온다</p>
+  <h2>제조 공학: 부품 구성과 공정의 변화</h2>
+  <p class="sub">BEV는 부품 수가 적지만, 배터리가 차량 원가의 약 30~40%를 차지한다 · ICE는 수십 년간 최적화된 생산망</p>
   <div style="display:grid;grid-template-columns:600px 1fr;gap:40px" class="prod">
     <div class="card">
       <h3>부품 수</h3>
@@ -355,7 +355,7 @@ h1:has(.abbr){line-height:1.42}
 
 <!-- 10 DENSITY+BATTERY -->
 <section class="slide light" data-t="에너지 밀도·배터리">
-  <h2>에너지 밀도: 배터리는 휘발유의 <span class="ice">약 1/20</span></h2>
+  <h2>에너지 밀도: <span class="ice">휘발유 ~12,000</span> vs <span class="bev">배터리 ~170</span> Wh/kg</h2>
   <p class="sub">같은 1kg에 담는 에너지(Wh/kg) — 전기차가 무거운 근본 이유와, 배터리 소재가 줄일 수 있는 폭</p>
   <div style="display:grid;grid-template-columns:1fr 380px;gap:40px">
     <div>
@@ -393,7 +393,7 @@ h1:has(.abbr){line-height:1.42}
     <div class="card bar-bev"><div class="num mid" style="color:#F87171">−20~30<span style="font-size:24px">%</span></div><h3 style="margin-top:10px;font-size:21px">겨울 주행거리 감소</h3><p style="font-size:16px">저온에서 전해질 저항 증가 + 난방에 배터리 전력 사용</p></div>
     <div class="card bar-hyb"><div class="num mid hyb">2~3<span style="font-size:24px">배</span></div><h3 style="margin-top:10px;font-size:21px">히트펌프 (COP)</h3><p style="font-size:16px">전기 1로 열 2~3을 얻음 · 전열 히터(1배)보다 효율적</p></div>
     <div class="card bar-bev"><div class="num mid bev">예열</div><h3 style="margin-top:10px;font-size:21px">프리컨디셔닝</h3><p style="font-size:16px">충전 전 배터리를 데워 급속 충전 속도 확보</p></div>
-    <div class="card bar-ice"><div class="num mid ice">~90<span style="font-size:24px">℃</span></div><h3 style="margin-top:10px;font-size:21px">엔진의 역설</h3><p style="font-size:16px">버려지는 폐열로 난방이 '공짜' · 효율이 낮아서 생기는 이점</p></div>
+    <div class="card bar-ice"><div class="num mid ice">~90<span style="font-size:24px">℃</span></div><h3 style="margin-top:10px;font-size:21px">엔진 폐열 난방</h3><p style="font-size:16px">엔진 열을 난방에 그대로 활용 → 겨울에도 주행거리 영향이 작다</p></div>
   </div>
   <div class="pg">11</div><div class="src">출처: U.S. DOE (fueleconomy.gov) · SAE International · 한국자동차연구원(KATECH)</div>
 </section>
@@ -457,14 +457,14 @@ h1:has(.abbr){line-height:1.42}
 
 <!-- 14 APPLICATION -->
 <section class="slide light" data-t="용도별 적합성">
-  <h2>한계가 걸리는 곳과 걸리지 않는 곳</h2>
+  <h2>용도에 따라 유리한 파워트레인이 다르다</h2>
   <p class="sub">하루 주행거리·적재 하중과 충전 인프라 접근성으로 본 용도별 적합 파워트레인</p>
   <div style="display:grid;grid-template-columns:960px 1fr;gap:36px">
     <svg id="amap" width="960" height="580" viewBox="0 0 960 580"></svg>
     <div style="display:flex;flex-direction:column;gap:14px">
       <div class="card bar-bev" style="padding:18px 22px"><h3 class="bev" style="font-size:21px">전기차가 맞는 곳</h3><p style="font-size:16px">짧고 예측 가능한 주행 · 정해진 곳에서 충전 · 잦은 정차(회생제동)</p></div>
       <div class="card bar-hyb" style="padding:18px 22px"><h3 class="hyb" style="font-size:21px">과도기 (HEV · PHEV · EREV)</h3><p style="font-size:16px">장거리 승용 · 충전망이 아직 부족한 지역</p></div>
-      <div class="card bar-ice" style="padding:18px 22px"><h3 class="ice" style="font-size:21px">내연기관이 남는 곳</h3>
+      <div class="card bar-ice" style="padding:18px 22px"><h3 class="ice" style="font-size:21px">내연기관이 맞는 곳</h3>
         <ul class="k" style="color:#F97316;margin-top:4px"><li style="font-size:16px;padding:3px 0 3px 20px"><span style="color:#0F172A"><b>장거리 대형 트럭</b> ← 무게 · 충전 시간</span></li><li style="font-size:16px;padding:3px 0 3px 20px"><span style="color:#0F172A"><b>건설 · 광산 · 농기계</b> ← 무게 · 인프라</span></li><li style="font-size:16px;padding:3px 0 3px 20px"><span style="color:#0F172A"><b>군용 · 재난</b> ← 인프라 · 보급</span></li><li style="font-size:16px;padding:3px 0 3px 20px"><span style="color:#0F172A"><b>극한 지역</b> ← 저온 · 인프라</span></li></ul></div>
     </div>
   </div>
@@ -493,7 +493,7 @@ h1:has(.abbr){line-height:1.42}
   </div>
   <div style="margin-top:24px;border-radius:20px;padding:28px 40px;background:linear-gradient(90deg,rgba(249,115,22,.16),rgba(16,185,129,.16),rgba(6,182,212,.16));border:2px solid #10B981">
     <div style="font-size:17px;font-weight:800;color:#6EE7B7;margin-bottom:8px">Q. 전기차는 내연기관을 완전히 대체할 수 있을까? → A. 분야에 따라 다르다</div>
-    <div style="font-size:29px;font-weight:700;line-height:1.45">전기차는 <span class="bev">변환·구동</span>에서 앞서지만 <span class="ice">에너지 저장</span>에 한계가 있어,<br>자동차 시장은 완전 대체가 아닌 <span class="hyb">분야별 역할 분담과 점진적 공존</span>으로 나아간다.</div>
+    <div style="font-size:29px;font-weight:700;line-height:1.45">전기차는 <span class="bev">변환·구동 효율</span>에서, 내연기관차는 <span class="ice">에너지 저장·보급</span>에서 강점이 있어,<br>자동차 시장은 완전 대체가 아닌 <span class="hyb">분야별 역할 분담과 점진적 공존</span>으로 나아간다.</div>
   </div>
   <div class="pg">15</div><div class="src">출처: IEA Global EV Outlook 2026 · European Commission · BNEF EV Outlook · KATECH 종합 (전망치)</div>
 </section>
@@ -678,11 +678,6 @@ s+=`<text x="${L+W}" y="${T+H+34}" text-anchor="end" font-size="16" fill="#47556
 s+=`<text x="${L-20}" y="${T}" font-size="16" fill="#475569" font-weight="700" transform="rotate(-90 ${L-20} ${T})" text-anchor="end">충전 인프라 좋음 ↑</text>`;
 $('#amap').innerHTML=s;
 }
-
-// verdict badges
-{const B={6:'BEV 우위',7:'BEV 우위',8:'BEV 우위',9:'BEV 우위',10:'ICE 우위',11:'ICE 우위',12:'ICE 우위',13:'ICE 우위'};
-document.querySelectorAll('.slide').forEach((sec,i)=>{const b=B[i+1];if(!b)return;const h=sec.querySelector('h2');const c=b[0]=='B'?'#06B6D4':'#F97316';
- h.insertAdjacentHTML('beforeend',` <span style="display:inline-block;vertical-align:middle;font:800 17px/1 'Noto Sans KR',sans-serif;letter-spacing:0;padding:9px 14px;border-radius:999px;background:${c};color:#0F172A;margin-left:10px;transform:translateY(-6px)">${b}</span>`)});}
 
 // slide 12: mixed line
 {const seq=[ICE,HYB,BEV,BEV,ICE,HYB,BEV,HYB,BEV];const lab={[ICE]:'ICE',[HYB]:'HEV',[BEV]:'BEV'};let s='';
