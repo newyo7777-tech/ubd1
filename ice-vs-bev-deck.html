@@ -66,6 +66,9 @@ h1:has(.abbr){line-height:1.42}
 .dark .gl{border-top:1px solid #334155;color:#CBD5E1}.light .gl{border-top:1px solid #E2E8F0;color:#334155}
 .gl .gk{font-weight:900;color:#10B981;margin-right:-8px}.light .gl .gk{color:#047857}
 .gl b{font-weight:800}.dark .gl b{color:#F8FAFC}.light .gl b{color:#0F172A}
+.cellrow .card{min-height:200px;padding:28px 24px}
+.thrm .card{min-height:250px;padding:28px 26px}
+.prod>div{min-height:600px}
 .chev{font-size:30px;color:var(--mute);align-self:center}
 /* nav */
 #nav{position:relative;height:calc(60px + env(safe-area-inset-bottom,0px));padding:0 max(16px,env(safe-area-inset-right,0px)) env(safe-area-inset-bottom,0px) max(16px,env(safe-area-inset-left,0px));display:flex;align-items:center;gap:12px;background:#020617;border-top:1px solid #1E293B}
@@ -129,45 +132,45 @@ h1:has(.abbr){line-height:1.42}
   <div style="position:relative;max-width:1180px">
     <div style="display:flex;gap:10px;margin-bottom:26px"><span class="tag t-ice">ICE 내연기관차</span><span class="tag t-hyb">HEV · PHEV · EREV</span><span class="tag t-bev">BEV 전기차</span></div>
     <h1>내연기관차<span class="ice abbr">(ICE)<small>(ICE, Internal Combustion Engine)</small></span> vs 전기차<span class="bev abbr">(BEV)<small>(BEV, Battery Electric Vehicle)</small></span><br>심층 비교 분석</h1>
-    <p style="font-size:28px;margin:22px 0 0;color:#CBD5E1;font-weight:500">구동 원리와 안전 이슈부터 2026 글로벌 시장·산업 전략까지</p>
+    <p style="font-size:28px;margin:22px 0 0;color:#CBD5E1;font-weight:500">구동 원리 · 효율 · 에너지 저장 · 안전의 공학적 비교</p>
   </div>
   <div style="position:absolute;left:80px;bottom:60px;font-size:18px;color:#94A3B8">AI 활용 교양 · 10분 발표 · 2026</div>
   <div class="src">데이터 기준: IEA Global EV Outlook 2026 외 공식 통계</div>
 </section>
 
 <!-- 02 INTRO -->
-<section class="slide light" data-t="도입">
+<section class="slide light" data-t="질문·목표">
   <div style="font-size:20px;font-weight:800;color:#047857;margin-bottom:6px">이 발표가 답하려는 질문</div>
-  <h2 style="font-size:54px">전기차가 내연기관을 <span class="bev">100%</span> 대체할까?</h2>
-  <p class="sub">규제는 전환을 밀고, 시장은 주춤한다 — 세 가지 세부 질문으로 나눠 답한다</p>
+  <h2 style="font-size:52px">공학적으로, 전기차는 내연기관보다 <span class="bev">나은 동력 시스템</span>인가?</h2>
+  <p class="sub">시장·가격이 아니라 에너지를 바꾸고, 전달하고, 저장하는 방식으로 비교한다</p>
   <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:28px">
-    <div class="card bar-hyb" style="padding:30px 30px 26px">
-      <div style="font-size:17px;font-weight:900;color:#047857">Q1</div>
-      <h3 style="font-size:27px;margin:6px 0 16px">한 가지 파워트레인으로 충분할까?</h3>
-      <div class="num big hyb">~30<span style="font-size:36px">%</span></div>
-      <p style="margin-top:12px;color:#334155">2026년 신차 중 전기차(BEV+PHEV) 비중 전망.<br>나머지 약 70%는 여전히 엔진을 단다</p>
-      <div style="display:flex;justify-content:space-between;margin-top:18px;padding-top:14px;border-top:1px solid #E2E8F0;font-size:15px;color:#475569"><span>근거 11~14p</span><b style="color:#047857">답 → 15p ①</b></div>
-    </div>
     <div class="card bar-bev" style="padding:30px 30px 26px">
-      <div style="font-size:17px;font-weight:900;color:#0E7490">Q2</div>
-      <h3 style="font-size:27px;margin:6px 0 16px">산업의 가치는 어디로 이동하나?</h3>
-      <div class="num big bev">30~40<span style="font-size:36px">%</span></div>
-      <p style="margin-top:12px;color:#334155">전기차 원가 중 배터리 비중.<br>기계 부품에서 배터리·반도체·SW로</p>
-      <div style="display:flex;justify-content:space-between;margin-top:18px;padding-top:14px;border-top:1px solid #E2E8F0;font-size:15px;color:#475569"><span>근거 4·6·7·12p</span><b style="color:#0E7490">답 → 15p ②</b></div>
+      <div style="font-size:17px;font-weight:900;color:#0E7490">Q1 · 효율</div>
+      <h3 style="font-size:27px;margin:6px 0 16px">에너지를 얼마나 잘 쓰나?</h3>
+      <div class="num big bev">×3<span style="font-size:36px"></span></div>
+      <p style="margin-top:12px;color:#334155">연료(전기) 에너지 중 바퀴까지 가는 비율<br>ICE 20~35% vs BEV 80~90%</p>
+      <div style="display:flex;justify-content:space-between;margin-top:18px;padding-top:14px;border-top:1px solid #E2E8F0;font-size:15px;color:#475569"><span>근거 6·7·14p</span><b style="color:#0E7490">답 → 15p</b></div>
+    </div>
+    <div class="card bar-hyb" style="padding:30px 30px 26px">
+      <div style="font-size:17px;font-weight:900;color:#047857">Q2 · 구조</div>
+      <h3 style="font-size:27px;margin:6px 0 16px">얼마나 단순한가?</h3>
+      <div class="num big hyb">1/3<span style="font-size:36px"></span></div>
+      <p style="margin-top:12px;color:#334155">부품 수: ICE 2~3만 개 vs BEV 약 1만 개<br>다단 변속기 vs 1단 감속기</p>
+      <div style="display:flex;justify-content:space-between;margin-top:18px;padding-top:14px;border-top:1px solid #E2E8F0;font-size:15px;color:#475569"><span>근거 3·4·5·13p</span><b style="color:#047857">답 → 15p</b></div>
     </div>
     <div class="card bar-ice" style="padding:30px 30px 26px">
-      <div style="font-size:17px;font-weight:900;color:#C2410C">Q3</div>
-      <h3 style="font-size:27px;margin:6px 0 16px">대중화의 조건은 무엇인가?</h3>
-      <div class="num big ice">가격·안전<span style="font-size:36px"></span></div>
-      <p style="margin-top:12px;color:#334155">캐즘을 넘는 두 열쇠:<br>내연기관과 같은 가격, 화재에 대한 신뢰</p>
-      <div style="display:flex;justify-content:space-between;margin-top:18px;padding-top:14px;border-top:1px solid #E2E8F0;font-size:15px;color:#475569"><span>근거 9·10p</span><b style="color:#C2410C">답 → 15p ③</b></div>
+      <div style="font-size:17px;font-weight:900;color:#C2410C">Q3 · 저장·안전</div>
+      <h3 style="font-size:27px;margin:6px 0 16px">에너지를 가볍고 안전하게 싣나?</h3>
+      <div class="num big ice">1/20<span style="font-size:36px"></span></div>
+      <p style="margin-top:12px;color:#334155">바퀴 기준 에너지 밀도: 배터리는 휘발유의 약 1/20<br>충전 시간 · 저온 성능 · 열폭주</p>
+      <div style="display:flex;justify-content:space-between;margin-top:18px;padding-top:14px;border-top:1px solid #E2E8F0;font-size:15px;color:#475569"><span>근거 8~12p</span><b style="color:#C2410C">답 → 15p</b></div>
     </div>
     </div>
   <div class="goal" style="margin-top:40px;padding:36px 40px;display:flex;gap:30px;align-items:center">
     <div style="flex:none;font-size:17px;font-weight:800;color:var(--hyb);border:2px solid var(--hyb);border-radius:10px;padding:10px 14px">발표 목표</div>
-    <div style="flex:1">구동 원리·탄소·안전·시장 데이터로<br>전환이 <span class="ice">‘완전한 교체’</span>인지 <span class="hyb">‘점진적 다원화’</span>인지 판단한다</div><div style="flex:none;font-size:17px;color:#94A3B8;text-align:right">답은<br><b style="color:#F8FAFC;font-size:22px">15p</b></div>
+    <div style="flex:1">구동 · 효율 · 에너지 저장 · 안전을 <span class="bev">공학 지표</span>로 비교해<br>전기차의 <span class="hyb">우위</span>와 <span class="ice">남은 과제</span>를 규명한다</div><div style="flex:none;font-size:17px;color:#94A3B8;text-align:right">답은<br><b style="color:#F8FAFC;font-size:22px">15p</b></div>
   </div>
-  <div class="pg">02</div><div class="src">출처: IEA Global EV Outlook 2026 · BloombergNEF (BNEF) Battery Outlook</div>
+  <div class="pg">02</div><div class="src">출처: U.S. DOE / EPA (fueleconomy.gov) · SAE International · 한국자동차연구원(KATECH)</div>
 </section>
 
 <!-- 03 ICE -->
@@ -273,9 +276,49 @@ h1:has(.abbr){line-height:1.42}
   <div class="pg">06</div><div class="src">출처: U.S. DOE / EPA (fueleconomy.gov) · IEA Global EV Outlook 2026</div>
 </section>
 
+<!-- 07 TORQUE -->
+<section class="slide dark" data-t="토크·출력">
+  <h2>토크 곡선: 모터는 <span class="bev">0 rpm부터</span> 최대 힘</h2>
+  <p class="sub">회전수(rpm)에 따른 토크·출력 특성 — 각자의 최댓값을 100%로 나타낸 전형적 형태</p>
+  <div style="display:grid;grid-template-columns:920px 1fr;gap:36px">
+    <svg id="tq" width="920" height="560" viewBox="0 0 920 560"></svg>
+    <div style="display:flex;flex-direction:column;gap:16px">
+      <div class="card bar-bev"><h3 class="bev">즉각적인 힘</h3><p>모터는 멈춘 상태(0 rpm)부터 최대 토크 → 출발 가속이 빠르고 매끄럽다</p></div>
+      <div class="card bar-ice"><h3 class="ice">좁은 사용 대역</h3><p>엔진은 약 800~6,500 rpm에서만 쓸 만한 힘 → <b>6~10단 변속기</b>로 대역을 맞춰야 한다</p></div>
+      <div class="card bar-hyb"><h3 class="hyb">넓은 사용 대역</h3><p>모터는 최대 15,000~20,000 rpm까지 회전 → <b>1단 감속기</b>로 충분</p></div>
+    </div>
+  </div>
+  <div class="pg">07</div><div class="src">출처: SAE International · U.S. DOE Vehicle Technologies Office (전형적 특성 곡선, 정규화)</div>
+</section>
+
+<!-- 08 DENSITY -->
+<section class="slide light" data-t="에너지 밀도">
+  <h2>전기차의 약점: 에너지 밀도 <span class="ice">약 20배</span> 차이</h2>
+  <p class="sub">같은 1kg에 담을 수 있는 에너지 (Wh/kg) — 전기차가 무거운 근본 이유</p>
+  <div style="display:grid;grid-template-columns:1fr 380px;gap:44px">
+    <div>
+      <div style="font-size:18px;font-weight:800;color:#475569;margin-bottom:4px">① 연료 자체의 에너지</div>
+      <div style="display:grid;grid-template-columns:170px 1fr 170px;gap:16px;align-items:center;margin:12px 0"><b style="font-size:19px;color:#F97316">휘발유</b><div style="height:40px;background:#E2E8F0;border-radius:6px;position:relative"><div style="position:absolute;left:0;top:0;bottom:0;width:max(100%,6px);background:#F97316;border-radius:6px"></div></div><span class="num" style="font-size:28px;white-space:nowrap">~12,000</span></div><div style="display:grid;grid-template-columns:170px 1fr 170px;gap:16px;align-items:center;margin:12px 0"><b style="font-size:19px;color:#06B6D4">배터리 셀</b><div style="height:40px;background:#E2E8F0;border-radius:6px;position:relative"><div style="position:absolute;left:0;top:0;bottom:0;width:max(2.2916666666666665%,6px);background:#06B6D4;border-radius:6px"></div></div><span class="num" style="font-size:28px;white-space:nowrap">250~300</span></div><div style="display:grid;grid-template-columns:170px 1fr 170px;gap:16px;align-items:center;margin:12px 0"><b style="font-size:19px;color:#0E7490">배터리 팩</b><div style="height:40px;background:#E2E8F0;border-radius:6px;position:relative"><div style="position:absolute;left:0;top:0;bottom:0;width:max(1.4166666666666667%,6px);background:#0E7490;border-radius:6px"></div></div><span class="num" style="font-size:28px;white-space:nowrap">160~180</span></div>
+      <div style="font-size:18px;font-weight:800;color:#475569;margin:30px 0 4px">② 바퀴에 전달되는 에너지 (변환 효율 반영)</div>
+      <div style="display:grid;grid-template-columns:170px 1fr 170px;gap:16px;align-items:center;margin:12px 0"><b style="font-size:19px;color:#F97316">휘발유 × 25%</b><div style="height:40px;background:#E2E8F0;border-radius:6px;position:relative"><div style="position:absolute;left:0;top:0;bottom:0;width:max(25%,6px);background:#F97316;border-radius:6px"></div></div><span class="num" style="font-size:28px;white-space:nowrap">~3,000</span></div><div style="display:grid;grid-template-columns:170px 1fr 170px;gap:16px;align-items:center;margin:12px 0"><b style="font-size:19px;color:#0E7490">배터리 팩 × 90%</b><div style="height:40px;background:#E2E8F0;border-radius:6px;position:relative"><div style="position:absolute;left:0;top:0;bottom:0;width:max(1.25%,6px);background:#0E7490;border-radius:6px"></div></div><span class="num" style="font-size:28px;white-space:nowrap">~150</span></div>
+      <p style="font-size:16px;color:#64748B;margin-top:14px">효율이 3배 좋아도 밀도 차이를 다 메우지 못한다 → 바퀴 기준 약 20배</p>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:18px">
+      <div class="card" style="background:#0F172A;color:#F8FAFC;border:0">
+        <div style="font-size:17px;color:#94A3B8">500km를 달리는 데 필요한 무게</div>
+        <div style="display:flex;justify-content:space-between;align-items:baseline;margin-top:14px"><b class="ice" style="font-size:20px">연료</b><span class="num ice" style="font-size:52px">~30<span style="font-size:22px">kg</span></span></div>
+        <div style="display:flex;justify-content:space-between;align-items:baseline;margin-top:6px"><b class="bev" style="font-size:20px">배터리 팩</b><span class="num bev" style="font-size:52px">~500<span style="font-size:22px">kg</span></span></div>
+        <div style="font-size:15px;color:#94A3B8;margin-top:10px">중형 승용차 기준 대략치</div>
+      </div>
+      <div class="card bar-hyb"><h3 class="hyb" style="font-size:21px">무게가 부르는 연쇄</h3><p style="font-size:17px">차체 중량 ↑ → 타이어·브레이크 마모 ↑ → 서스펜션 강화 → 다시 무게 ↑</p></div>
+    </div>
+  </div>
+  <div class="pg">08</div><div class="src">출처: U.S. DOE AFDC Fuel Properties · BloombergNEF (BNEF) Battery Outlook · IEA</div>
+</section>
+
 <!-- 07 BATTERY & CHARGING -->
-<section class="slide dark" data-t="배터리·충전">
-  <h2>배터리 소재 3종 · 충전 규격 경쟁</h2>
+<section class="slide dark" data-t="배터리">
+  <h2>배터리 공학: 소재 3종과 셀 구조</h2>
   <p class="sub">밀도의 NCM, 가격·안전의 LFP, 차세대 전고체</p>
   <div style="display:grid;grid-template-columns:200px 1fr 220px 260px;gap:0;font-size:18px" id="batt">
     <div style="color:#94A3B8;font-weight:700;padding:8px 0;border-bottom:1px solid #334155">소재</div>
@@ -283,62 +326,55 @@ h1:has(.abbr){line-height:1.42}
     <div style="color:#94A3B8;font-weight:700;padding:8px 0;border-bottom:1px solid #334155">열 안정성</div>
     <div style="color:#94A3B8;font-weight:700;padding:8px 0;border-bottom:1px solid #334155">특징</div>
   </div>
-  <div class="grid2" style="margin-top:28px">
-    <div class="card bar-bev" style="display:flex;gap:24px;align-items:center">
-      <svg width="120" height="120" viewBox="0 0 120 120"><rect x="38" y="10" width="44" height="70" rx="20" fill="none" stroke="#06B6D4" stroke-width="5"/><circle cx="52" cy="42" r="6" fill="#06B6D4"/><circle cx="68" cy="42" r="6" fill="#06B6D4"/><rect x="50" y="80" width="20" height="30" rx="4" fill="#06B6D4"/></svg>
-      <div><h3>NACS <span style="font-size:17px;color:#94A3B8;font-weight:500">테슬라 · 북미 표준(SAE J3400)</span></h3><p>경량·소형 커넥터, 슈퍼차저망 개방<br><span class="tag t-bev" style="margin-top:8px">현대·기아</span><span class="tag t-bev">GM</span><span class="tag t-bev">포드</span><span class="tag t-bev">합류</span></p></div>
-    </div>
-    <div class="card bar-hyb" style="display:flex;gap:24px;align-items:center">
-      <svg width="120" height="120" viewBox="0 0 120 120"><circle cx="60" cy="40" r="30" fill="none" stroke="#10B981" stroke-width="5"/><circle cx="48" cy="36" r="5" fill="#10B981"/><circle cx="72" cy="36" r="5" fill="#10B981"/><circle cx="60" cy="52" r="5" fill="#10B981"/><rect x="34" y="78" width="52" height="34" rx="10" fill="none" stroke="#10B981" stroke-width="5"/><circle cx="50" cy="95" r="6" fill="#10B981"/><circle cx="70" cy="95" r="6" fill="#10B981"/></svg>
-      <div><h3>CCS <span style="font-size:17px;color:#94A3B8;font-weight:500">한국 · 유럽 표준 (Combo)</span></h3><p>AC+DC 통합 커넥터<br><b class="hyb">800V 초고속 충전</b>에 강점, 공공 충전망 표준</p></div>
-    </div>
+  <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:44px" class="cellrow">
+    <div class="card" style="display:flex;gap:18px;align-items:center"><svg width="80" height="96" viewBox="0 0 80 96"><rect x="22" y="8" width="36" height="80" rx="18" fill="none" stroke="#06B6D4" stroke-width="4"/><rect x="32" y="2" width="16" height="8" rx="2" fill="#06B6D4"/></svg><div><h3 style="font-size:21px">원통형</h3><p style="font-size:16px">건전지 모양 · 대량생산 유리 (테슬라 4680)</p></div></div>
+    <div class="card" style="display:flex;gap:18px;align-items:center"><svg width="80" height="96" viewBox="0 0 80 96"><rect x="10" y="14" width="60" height="74" rx="6" fill="none" stroke="#06B6D4" stroke-width="4"/><rect x="18" y="6" width="12" height="9" fill="#06B6D4"/><rect x="50" y="6" width="12" height="9" fill="#06B6D4"/></svg><div><h3 style="font-size:21px">각형</h3><p style="font-size:16px">알루미늄 캔 · 단단하고 안전성 유리</p></div></div>
+    <div class="card" style="display:flex;gap:18px;align-items:center"><svg width="80" height="96" viewBox="0 0 80 96"><path d="M14 16h52v72H14z" fill="none" stroke="#06B6D4" stroke-width="4" stroke-linejoin="round"/><rect x="24" y="4" width="10" height="13" fill="#06B6D4"/><rect x="46" y="4" width="10" height="13" fill="#06B6D4"/></svg><div><h3 style="font-size:21px">파우치형</h3><p style="font-size:16px">얇은 필름 포장 · 가볍고 형태 자유</p></div></div>
+    <div class="card bar-hyb" style="display:flex;flex-direction:column;justify-content:center"><h3 style="font-size:21px" class="hyb">셀 → 모듈 → 팩</h3><p style="font-size:16px">CTP: 모듈을 없애고 셀을 팩에 바로 넣어 공간·무게 절감</p></div>
   </div>
-  <div class="pg">07</div><div class="src">출처: BloombergNEF (BNEF) Battery Outlook · IEA Global EV Outlook 2026 · SAE J3400</div>
+  <div class="pg">09</div><div class="src">출처: BloombergNEF (BNEF) Battery Outlook · IEA Global EV Outlook 2026</div>
 </section>
 
-<!-- 08 LCA -->
-<section class="slide light" data-t="LCA 탄소">
-  <h2>생애주기(LCA) 탄소: 전기차 <span class="bev">약 43% 절감</span></h2>
-  <p class="sub">중형 승용차 · 20만 km 주행 · 글로벌 평균 전력믹스 기준 누적 배출량 (t CO₂eq)</p>
-  <div style="display:grid;grid-template-columns:960px 1fr;gap:40px">
-    <svg id="lca" width="960" height="560" viewBox="0 0 960 560"></svg>
-    <div style="display:flex;flex-direction:column;gap:18px">
-      <div id="stack"></div>
-      <div class="card" style="background:#0F172A;color:#F8FAFC;border:0">
-        <div style="font-size:16px;color:#94A3B8">탄소 손익분기점</div>
-        <div class="num hyb" style="font-size:48px;line-height:1.1">2.5~3.5<span style="font-size:24px">만 km</span></div>
-        <div style="font-size:16px">출고 후 이 시점부터 BEV 누적 배출이 ICE보다 적어짐</div>
+<!-- 10 CHARGING -->
+<section class="slide light" data-t="충전 공학">
+  <h2>충전 vs 주유: 에너지가 들어가는 <span class="ice">속도</span></h2>
+  <p class="sub">1초에 차로 들어가는 에너지(전력, kW) — 로그 눈금 · 대략치</p>
+  <div style="display:grid;grid-template-columns:1fr 440px;gap:40px">
+    <div>
+      <div style="display:grid;grid-template-columns:150px 1fr 160px;gap:14px;align-items:center;margin:10px 0"><b style="font-size:18px;color:#F97316">주유기</b><div style="height:34px;background:#E2E8F0;border-radius:6px;position:relative"><div style="position:absolute;left:0;top:0;bottom:0;width:86.0%;background:#F97316;border-radius:6px"></div></div><span class="num" style="font-size:24px;white-space:nowrap">~20,000 kW</span></div><div style="display:grid;grid-template-columns:150px 1fr 160px;gap:14px;align-items:center;margin:10px 0"><b style="font-size:18px;color:#06B6D4">초급속 (800V)</b><div style="height:34px;background:#E2E8F0;border-radius:6px;position:relative"><div style="position:absolute;left:0;top:0;bottom:0;width:50.9%;background:#06B6D4;border-radius:6px"></div></div><span class="num" style="font-size:24px;white-space:nowrap">350 kW</span></div><div style="display:grid;grid-template-columns:150px 1fr 160px;gap:14px;align-items:center;margin:10px 0"><b style="font-size:18px;color:#0E7490">급속</b><div style="height:34px;background:#E2E8F0;border-radius:6px;position:relative"><div style="position:absolute;left:0;top:0;bottom:0;width:40.0%;background:#0E7490;border-radius:6px"></div></div><span class="num" style="font-size:24px;white-space:nowrap">100 kW</span></div><div style="display:grid;grid-template-columns:150px 1fr 160px;gap:14px;align-items:center;margin:10px 0"><b style="font-size:18px;color:#64748B">완속 (가정)</b><div style="height:34px;background:#E2E8F0;border-radius:6px;position:relative"><div style="position:absolute;left:0;top:0;bottom:0;width:16.9%;background:#64748B;border-radius:6px"></div></div><span class="num" style="font-size:24px;white-space:nowrap">7 kW</span></div>
+      <div style="display:grid;grid-template-columns:150px 1fr 160px;gap:14px;font-size:14px;color:#64748B"><span></span><div style="display:flex;justify-content:space-between"><span>1</span><span>10</span><span>100</span><span>1,000</span><span>10,000</span><span>100,000 kW</span></div><span></span></div>
+      <p style="font-size:17px;color:#334155;margin-top:16px">휘발유 약 40L/분 × 약 9kWh/L ≈ 20MW. 엔진 효율(25%)을 반영해도 주유가 초급속 충전보다 <b class="ice">약 15배</b> 빠르다</p>
+      <div class="grid2" style="margin-top:20px;gap:20px">
+        <div class="card bar-bev" style="padding:18px 22px"><h3 style="font-size:20px">NACS <span style="font-size:15px;color:#64748B;font-weight:500">북미 표준 (SAE J3400)</span></h3><p style="font-size:16px">경량·소형 커넥터, 현대·기아·GM·포드 합류</p></div>
+        <div class="card bar-hyb" style="padding:18px 22px"><h3 style="font-size:20px">CCS <span style="font-size:15px;color:#64748B;font-weight:500">한국·유럽 표준 (Combo)</span></h3><p style="font-size:16px">AC+DC 통합 커넥터, 800V 초고속에 강점</p></div>
       </div>
     </div>
+    <div class="card" style="background:#0F172A;color:#F8FAFC;border:0;padding:30px">
+      <div style="font-size:17px;color:#94A3B8">800V가 빠른 이유</div>
+      <div class="num" style="font-size:64px;margin:10px 0"><span class="bev">P</span> = V × I</div>
+      <ul class="k" style="color:#06B6D4">
+        <li><span style="color:#F8FAFC">전압 2배 → 같은 전류로 <b>전력 2배</b></span></li>
+        <li><span style="color:#F8FAFC">같은 전력이면 전류 ½ → 발열(I²R) <b>¼</b></span></li>
+        <li><span style="color:#F8FAFC">케이블이 얇고 가벼워짐</span></li>
+      </ul>
+      <div style="margin-top:18px;padding-top:16px;border-top:1px solid #334155"><div class="num hyb" style="font-size:44px">~18<span style="font-size:22px">분</span></div><div style="font-size:16px">E-GMP 800V · 배터리 10→80% 충전</div></div>
+    </div>
   </div>
-  <div class="pg">08</div><div class="src">출처: 국제청정교통위원회(ICCT) Global LCA of passenger cars · IEA EV Life Cycle Assessment Calculator</div>
+  <div class="pg">10</div><div class="src">출처: SAE J3400 · CharIN (CCS) · U.S. DOE AFDC · 현대자동차그룹 E-GMP 기술 자료</div>
 </section>
 
-<!-- 09 TCO -->
-<section class="slide dark" data-t="소비자 체감">
-  <h2>소비자 체감 장단점 · 총소유비용(TCO)</h2>
-  <p class="sub">“사는 값”은 ICE가, “타는 값”은 BEV가 유리</p>
-  <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-bottom:24px">
-    <div class="card"><div class="num ice mid">5<span style="font-size:26px">분</span></div><p style="margin-top:8px">ICE 주유 시간 · 촘촘한 주유소망</p></div>
-    <div class="card"><div class="num bev mid">20~30<span style="font-size:26px">%</span></div><p style="margin-top:8px">BEV 심야 완속 충전 시 유류비 대비 에너지 비용</p></div>
-    <div class="card"><div class="num mid" style="color:#F87171">−20~30<span style="font-size:26px">%</span></div><p style="margin-top:8px">BEV 겨울철 주행거리 감소</p></div>
-    <div class="card"><div class="num bev mid">0<span style="font-size:26px">초</span></div><p style="margin-top:8px">BEV 최대 토크 도달 · 즉각 가속</p></div>
+<!-- 11 THERMAL -->
+<section class="slide dark" data-t="열관리">
+  <h2>열관리: 배터리는 <span class="hyb">15~35℃</span>에서 가장 잘 일한다</h2>
+  <p class="sub">온도에 따른 리튬이온 배터리의 상태 (대략적 구간) vs 엔진 작동 온도</p>
+  <svg id="th" width="1440" height="250" viewBox="0 0 1440 250"></svg>
+  <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:30px" class="thrm">
+    <div class="card bar-bev"><div class="num mid" style="color:#F87171">−20~30<span style="font-size:24px">%</span></div><h3 style="margin-top:10px;font-size:21px">겨울 주행거리 감소</h3><p style="font-size:16px">저온에서 전해질 저항 증가 + 난방에 배터리 전력 사용</p></div>
+    <div class="card bar-hyb"><div class="num mid hyb">2~3<span style="font-size:24px">배</span></div><h3 style="margin-top:10px;font-size:21px">히트펌프 (COP)</h3><p style="font-size:16px">전기 1로 열 2~3을 얻음 · 전열 히터(1배)보다 효율적</p></div>
+    <div class="card bar-bev"><div class="num mid bev">예열</div><h3 style="margin-top:10px;font-size:21px">프리컨디셔닝</h3><p style="font-size:16px">충전 전 배터리를 데워 급속 충전 속도 확보</p></div>
+    <div class="card bar-ice"><div class="num mid ice">~90<span style="font-size:24px">℃</span></div><h3 style="margin-top:10px;font-size:21px">엔진의 역설</h3><p style="font-size:16px">버려지는 폐열로 난방이 '공짜' · 효율이 낮아서 생기는 이점</p></div>
   </div>
-  <div class="grid2">
-    <div class="card bar-ice"><h3 class="ice">ICE 내연기관</h3>
-      <div style="display:grid;grid-template-columns:1fr 1fr;gap:18px">
-        <ul class="k" style="color:#6EE7B7"><li><span style="color:#F8FAFC">5분 주유 · 인프라</span></li><li><span style="color:#F8FAFC">낮은 초기 구매가</span></li><li><span style="color:#F8FAFC">안정적 중고차 시세</span></li></ul>
-        <ul class="k" style="color:#F87171"><li><span style="color:#F8FAFC">높은 유류비 · 소모품비</span></li><li><span style="color:#F8FAFC">공회전 소음 · 진동</span></li><li><span style="color:#F8FAFC">오일·필터 정기 교환</span></li></ul>
-      </div></div>
-    <div class="card bar-bev"><h3 class="bev">BEV 전기차</h3>
-      <div style="display:grid;grid-template-columns:1fr 1fr;gap:18px">
-        <ul class="k" style="color:#6EE7B7"><li><span style="color:#F8FAFC">낮은 유지비 · 정숙성</span></li><li><span style="color:#F8FAFC">V2L 캠핑·전력 공급</span></li><li><span style="color:#F8FAFC">통행료·주차 할인</span></li></ul>
-        <ul class="k" style="color:#F87171"><li><span style="color:#F8FAFC">충전 대기 · 시간</span></li><li><span style="color:#F8FAFC">겨울 주행거리 감소</span></li><li><span style="color:#F8FAFC">배터리 수리비 · 자차 보험료</span></li></ul>
-      </div></div>
-  </div>
-  <div class="card" style="margin-top:20px;display:grid;grid-template-columns:260px 1fr;gap:12px 20px;align-items:center;padding:22px 26px"><b style="font-size:18px">에너지 비용 지수<br><span style="font-size:14px;color:#94A3B8;font-weight:500">ICE 유류비 = 100</span></b><div style="display:grid;gap:10px"><div style="display:flex;align-items:center;gap:12px"><span class="ice" style="width:50px;font-weight:800">ICE</span><div class="bg-ice" style="width:80%;height:28px;border-radius:6px"></div><b class="num" style="font-size:22px">100</b></div><div style="display:flex;align-items:center;gap:12px"><span class="bev" style="width:50px;font-weight:800">BEV</span><div style="width:24%;display:flex"><div class="bg-bev" style="width:66.7%;height:28px;border-radius:6px 0 0 6px"></div><div class="bg-bev" style="width:33.3%;height:28px;opacity:.45;border-radius:0 6px 6px 0"></div></div><b class="num" style="font-size:22px;white-space:nowrap">20~30</b></div></div></div>
-  <div style="margin-top:14px;font-size:15px;color:#94A3B8"><span style="color:#6EE7B7">■</span> 장점 &nbsp; <span style="color:#F87171">■</span> 단점</div>
-  <div class="pg">09</div><div class="src">출처: 한국교통안전공단(TS) · Consumer Reports EV Ownership Cost Study</div>
+  <div class="pg">11</div><div class="src">출처: U.S. DOE (fueleconomy.gov) · SAE International · 한국자동차연구원(KATECH)</div>
 </section>
 
 <!-- 10 SAFETY -->
@@ -367,115 +403,83 @@ h1:has(.abbr){line-height:1.42}
       </div>
     </div>
   </div>
-  <div class="pg">10</div><div class="src">출처: 대한민국 소방청 국가화재정보시스템 · 국토교통부(MOLIT) 전기차 화재 안전대책(2024)</div>
+  <div class="pg">12</div><div class="src">출처: 대한민국 소방청 국가화재정보시스템 · 국토교통부(MOLIT) 전기차 화재 안전대책(2024)</div>
 </section>
 
-<!-- 11 SALES & POLICY -->
-<section class="slide dark" data-t="판매·정책">
-  <h2>글로벌 전기차 판매: 2026년 <span class="bev">약 2,300만 대</span></h2>
-  <p class="sub">BEV+PHEV 판매량(백만 대)과 신차 판매 중 비중 · 2026년은 전망치</p>
-  <div style="display:grid;grid-template-columns:860px 1fr;gap:34px">
-    <svg id="sales" width="860" height="560" viewBox="0 0 860 560"></svg>
-    <div style="display:grid;grid-template-columns:1fr;gap:12px">
-      <div class="card" style="padding:16px 20px"><h3 style="font-size:20px">🇰🇷 한국 2026</h3><p style="font-size:16px">기본가 <b class="num bev">5,300만 원</b> 미만 100% 지원 · BMS 안전·충전속도 차등 강화</p></div>
-      <div class="card" style="padding:16px 20px"><h3 style="font-size:20px">🇺🇸 미국</h3><p style="font-size:16px">세액공제 <b class="num bev">$7,500</b> 축소·종료 · 중국산 관세 EV <b class="num ice">100%</b> · 배터리 <b class="num ice">25%</b></p></div>
-      <div class="card" style="padding:16px 20px"><h3 style="font-size:20px">🇪🇺 EU</h3><p style="font-size:16px">신차 CO₂ <b class="num hyb">93.6 g/km</b> · 초과 g당 <b class="num ice">€95</b> · <b>2035</b> ICE 신차 금지</p></div>
-      <div class="card" style="padding:16px 20px"><h3 style="font-size:20px">🇨🇳 중국</h3><p style="font-size:16px">NEV 구매세 면제 한도 <b class="num ice">½</b> 축소 → 내수 속도 조절</p></div>
-    </div>
-  </div>
-  <div class="pg">11</div><div class="src">출처: IEA Global EV Outlook 2026 · 한국자동차모빌리티산업협회(KAMA) · 환경부 보조금 지침</div>
-</section>
-
-<!-- 12 PRODUCTION -->
-<section class="slide light" data-t="생산 구조">
-  <h2>생산은 <span class="bev">중국 약 75%</span> · 공정은 단순화</h2>
-  <p class="sub">글로벌 전기차 생산 비중과 제조 공정 혁신</p>
-  <div style="display:grid;grid-template-columns:520px 1fr;gap:50px">
-    <div>
-      <svg width="520" height="440" viewBox="0 0 520 440">
-        <circle cx="260" cy="210" r="160" fill="none" stroke="#E2E8F0" stroke-width="70"/>
-        <circle cx="260" cy="210" r="160" fill="none" stroke="#06B6D4" stroke-width="70" stroke-dasharray="753.98 1005.31" transform="rotate(-90 260 210)"/>
-        <text x="260" y="210" text-anchor="middle" font-size="76" class="n" fill="#0F172A">75%</text>
-        <text x="260" y="248" text-anchor="middle" font-size="20" fill="#475569" font-weight="700">중국</text>
-        <text x="64" y="88" font-size="20" fill="#64748B" font-weight="700" text-anchor="middle">기타</text>
-        <text x="64" y="116" font-size="26" fill="#64748B" class="n" text-anchor="middle">25%</text>
-      </svg>
-      <div class="card" style="padding:16px 20px"><p style="font-size:17px"><b>관세 회피형 해외 현지화</b> — 헝가리·튀르키예·태국·브라질 등 중국 기업 공장 확장</p></div>
+<!-- 13 PRODUCTION -->
+<section class="slide dark" data-t="제조 공학">
+  <h2>제조 공학: 부품은 <span class="bev">1/3</span>, 공정은 단순하게</h2>
+  <p class="sub">엔진·변속기·연료·배기계가 사라지고 배터리·모터·인버터가 들어온다</p>
+  <div style="display:grid;grid-template-columns:600px 1fr;gap:40px" class="prod">
+    <div class="card">
+      <h3>부품 수</h3>
+      <div style="display:grid;grid-template-columns:70px 1fr;gap:14px;align-items:center;margin-top:18px;font-size:18px">
+        <b class="ice">ICE</b><div style="display:flex;align-items:center;gap:12px"><div class="bg-ice" style="width:85%;height:40px;border-radius:6px"></div><span class="num" style="font-size:24px;white-space:nowrap">2~3만</span></div>
+        <b class="bev">BEV</b><div style="display:flex;align-items:center;gap:12px"><div class="bg-bev" style="width:34%;height:40px;border-radius:6px"></div><span class="num" style="font-size:24px;white-space:nowrap">~1만</span></div>
+      </div>
+      <div class="grid2" style="margin-top:26px;gap:20px">
+        <div><div style="font-weight:800;color:#FDBA74;margin-bottom:6px">사라지는 것</div><ul class="k" style="color:#F97316"><li><span style="color:#F8FAFC">엔진 · 다단 변속기</span></li><li><span style="color:#F8FAFC">연료 탱크 · 펌프</span></li><li><span style="color:#F8FAFC">배기관 · 촉매 · DPF</span></li></ul></div>
+        <div><div style="font-weight:800;color:#67E8F9;margin-bottom:6px">새로 들어오는 것</div><ul class="k" style="color:#06B6D4"><li><span style="color:#F8FAFC">배터리 팩 · BMS</span></li><li><span style="color:#F8FAFC">모터 · 인버터</span></li><li><span style="color:#F8FAFC">고전압 배선 · 열관리</span></li></ul></div>
+      </div>
     </div>
     <div style="display:flex;flex-direction:column;gap:22px">
-      <div class="card bar-bev">
+      <div class="card bar-bev" style="flex:1">
         <h3>① 기가캐스팅 (Giga-casting)</h3>
-        <p style="color:#475569">차체 하부 수십 개 부품을 초대형 다이캐스팅으로 일체형 주조</p>
-        <div style="margin-top:16px;display:grid;grid-template-columns:110px 1fr;gap:10px;align-items:center;font-size:17px">
-          <b class="ice">기존</b><div style="display:flex;align-items:center;gap:10px"><div class="bg-ice" style="width:100%;height:30px;border-radius:6px"></div><span class="num" style="white-space:nowrap">3만 개</span></div>
-          <b class="bev">BEV + 기가캐스팅</b><div style="display:flex;align-items:center;gap:10px"><div class="bg-bev" style="width:34%;height:30px;border-radius:6px"></div><span class="num" style="white-space:nowrap">1만여 개</span></div>
-        </div>
+        <p style="color:#CBD5E1">차체 하부 수십 개 부품을 초대형 다이캐스팅으로 한 번에 주조 → 용접·조립 공정 축소</p>
+        <div style="display:flex;align-items:center;gap:16px;margin-top:14px;font-size:17px"><span class="num ice" style="font-size:34px">70+</span><span>개 부품</span><span style="font-size:26px;color:#64748B">→</span><span class="num bev" style="font-size:34px">1</span><span>개 주조품 (리어 언더바디 사례)</span></div>
       </div>
-      <div class="card bar-hyb">
-        <h3>② 혼류 생산 체제</h3>
-        <p style="color:#475569">단일 라인에서 수요에 맞춰 ICE · HEV · BEV를 동시에 생산</p>
-        <svg width="860" height="110" viewBox="0 0 860 110" style="margin-top:8px">
-          <rect x="0" y="62" width="860" height="14" rx="7" fill="#CBD5E1"/>
+      <div class="card bar-hyb" style="flex:1">
+        <h3>② 혼류 생산</h3>
+        <p style="color:#CBD5E1">단일 라인에서 ICE · HEV · BEV를 함께 생산 → 공통 차체, 다른 파워트레인</p>
+        <svg width="760" height="110" viewBox="0 0 860 110" style="margin-top:8px;max-width:100%">
+          <rect x="0" y="62" width="860" height="14" rx="7" fill="#475569"/>
           <g id="mix"></g>
         </svg>
       </div>
     </div>
   </div>
-  <div class="pg">12</div><div class="src">출처: IEA Global EV Outlook 2026 · 산업연구원(KIET)</div>
+  <div class="pg">13</div><div class="src">출처: 산업연구원(KIET) · 한국자동차연구원(KATECH) · SAE International</div>
 </section>
 
-<!-- 13 OEM -->
-<section class="slide dark" data-t="기업 전략">
-  <h2>완성차 기업별 라인업 생존 전략</h2>
-  <p class="sub">파워트레인 무게중심 — <span class="ice">■ ICE</span> &nbsp;<span class="hyb">■ HEV/PHEV</span> &nbsp;<span class="bev">■ BEV</span> (전략 방향의 정성적 비중)</p>
-  <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:20px" id="oem"></div>
-  <div class="pg">13</div><div class="src">출처: 현대차·기아·Tesla·BYD·Mercedes-Benz·VW·Toyota 공식 IR 보고서 · 한국자동차연구원(KATECH)</div>
-</section>
-
-<!-- 14 LIMITS & BRIDGE -->
-<section class="slide light" data-t="한계·전망">
-  <h2>구조적 한계와 <span class="hyb">과도기 가교</span></h2>
-  <p class="sub">한쪽의 완승이 아니라, 다리를 건너는 시간</p>
-  <svg width="1440" height="300" viewBox="0 0 1440 300">
-    <rect x="0" y="40" width="380" height="220" rx="18" fill="#FFF7ED" stroke="#F97316" stroke-width="3"/>
-    <text x="30" y="88" font-size="28" font-weight="900" fill="#C2410C">ICE 한계</text>
-    <text x="30" y="140" font-size="20" fill="#0F172A">· 열효율 포화 (~35~40%)</text>
-    <text x="30" y="178" font-size="20" fill="#0F172A">· 탄소 규제 · 벌금 리스크</text>
-    <text x="30" y="216" font-size="20" fill="#0F172A">· 배출가스 후처리 원가 ↑</text>
-    <rect x="1060" y="40" width="380" height="220" rx="18" fill="#ECFEFF" stroke="#06B6D4" stroke-width="3"/>
-    <text x="1090" y="88" font-size="28" font-weight="900" fill="#0E7490">BEV 한계</text>
-    <text x="1090" y="140" font-size="20" fill="#0F172A">· 핵심 광물 공급망 편중</text>
-    <text x="1090" y="178" font-size="20" fill="#0F172A">· 전력망 피크 부하</text>
-    <text x="1090" y="216" font-size="20" fill="#0F172A">· 배터리 원가 · 가격</text>
-    <path d="M380 210 Q 720 -10 1060 210" fill="none" stroke="#10B981" stroke-width="10"/>
-    <line x1="380" y1="210" x2="1060" y2="210" stroke="#10B981" stroke-width="10"/>
-    <g stroke="#10B981" stroke-width="4"><line x1="470" y1="210" x2="470" y2="136"/><line x1="560" y1="210" x2="560" y2="94"/><line x1="650" y1="210" x2="650" y2="76"/><line x1="790" y1="210" x2="790" y2="76"/><line x1="880" y1="210" x2="880" y2="94"/><line x1="970" y1="210" x2="970" y2="136"/></g>
-    <rect x="560" y="150" width="320" height="110" rx="14" fill="#10B981"/>
-    <text x="720" y="192" text-anchor="middle" font-size="26" font-weight="900" fill="#fff">HEV · PHEV · EREV</text>
-    <text x="720" y="236" text-anchor="middle" font-size="34" class="n" fill="#fff">1,000 km+</text>
-  </svg>
-  <div style="display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:24px;margin-top:20px">
-    <div class="card bar-hyb"><h3 class="hyb">EREV · 주행거리 연장형</h3><p>엔진은 <b>발전기 역할만</b> 수행, 바퀴는 모터가 구동 → 1회 충전·주유로 <b class="num">1,000km 이상</b></p></div>
-    <div class="card bar-bev"><h3 class="bev">2030+ 승용 주류</h3><p><b>전고체 배터리</b> 상용화로 밀도·안전 동시 개선, 승용차 주류로 안착</p></div>
-    <div class="card bar-ice"><h3 class="ice">ICE의 공존 영역</h3><p><b>e-Fuel 합성연료 · 수소 엔진</b>으로 상용·특수 분야에서 존속</p></div>
+<!-- 08 LCA -->
+<section class="slide light" data-t="LCA 탄소">
+  <h2>생애주기(LCA) 탄소: 전기차 <span class="bev">약 43% 절감</span></h2>
+  <p class="sub">중형 승용차 · 20만 km 주행 · 글로벌 평균 전력믹스 기준 누적 배출량 (t CO₂eq)</p>
+  <div style="display:grid;grid-template-columns:960px 1fr;gap:40px">
+    <svg id="lca" width="960" height="560" viewBox="0 0 960 560"></svg>
+    <div style="display:flex;flex-direction:column;gap:18px">
+      <div id="stack"></div>
+      <div class="card" style="background:#0F172A;color:#F8FAFC;border:0">
+        <div style="font-size:16px;color:#94A3B8">탄소 손익분기점</div>
+        <div class="num hyb" style="font-size:48px;line-height:1.1">2.5~3.5<span style="font-size:24px">만 km</span></div>
+        <div style="font-size:16px">출고 후 이 시점부터 BEV 누적 배출이 ICE보다 적어짐</div>
+      </div>
+    </div>
   </div>
-  <div class="pg">14</div><div class="src">출처: BloombergNEF (BNEF) EV Outlook · IEA Global Critical Minerals Outlook</div>
+  <div class="pg">14</div><div class="src">출처: 국제청정교통위원회(ICCT) Global LCA of passenger cars · IEA EV Life Cycle Assessment Calculator</div>
 </section>
 
 <!-- 15 CONCLUSION -->
 <section class="slide dark" data-t="결론">
-  <h2>시장·산업적 핵심 시사점</h2>
-  <p class="sub">Q. 전기차가 내연기관을 100% 대체할까? → <b style="color:#F8FAFC">A. 아니다, 함께 가며 점진적으로 옮겨 간다</b></p>
-  <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:24px">
-    <div class="card bar-hyb"><div class="num hyb big">01</div><h3 style="margin-top:14px"><span class="tag t-hyb" style="font-size:14px;vertical-align:middle">Q1 답</span> 멀티 파워트레인</h3><p>100% BEV 일방향 → <b class="hyb">유연성 · 혼류 생산</b>이 생존 조건</p></div>
-    <div class="card bar-bev"><div class="num bev big">30~40<span style="font-size:40px">%</span></div><h3 style="margin-top:14px"><span class="tag t-bev" style="font-size:14px;vertical-align:middle">Q2 답</span> 가치사슬 이동</h3><p>기계 부품 → <b class="bev">배터리(차량 원가 30~40%)</b> · 전력반도체 · SDV</p></div>
-    <div class="card bar-ice"><div class="num big" style="color:#F8FAFC">=</div><h3 style="margin-top:14px"><span class="tag t-ice" style="font-size:14px;vertical-align:middle">Q3 답</span> 대중화 임계점</h3><p><b class="bev">가격 동등성(Price Parity)</b> + <b class="ice">화재 안전 신뢰</b></p></div>
+  <h2>결론: 변환은 <span class="bev">전기차</span>, 저장은 아직 <span class="ice">숙제</span></h2>
+  <p class="sub">Q. 공학적으로, 전기차는 내연기관보다 나은 동력 시스템인가?</p>
+  <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:22px">
+    <div class="card bar-bev" style="padding:26px 28px"><div style="display:flex;justify-content:space-between;align-items:center"><b style="font-size:18px;color:#67E8F9">Q1 · 효율</b><span class="tag" style="background:#06B6D4;color:#0F172A;margin:0">BEV 우위</span></div><div class="num mid" style="margin-top:14px;color:#67E8F9">80~90%</div><p style="margin-top:10px;font-size:17px">ICE 20~35% 대비 약 3배 · 0 rpm 최대 토크 · 생애 탄소 약 43% 적음</p></div>
+    <div class="card bar-hyb" style="padding:26px 28px"><div style="display:flex;justify-content:space-between;align-items:center"><b style="font-size:18px;color:#6EE7B7">Q2 · 구조</b><span class="tag" style="background:#10B981;color:#0F172A;margin:0">BEV 우위</span></div><div class="num mid" style="margin-top:14px;color:#6EE7B7">부품 1/3</div><p style="margin-top:10px;font-size:17px">1단 감속기 · 무진동 연속 토크 · 기가캐스팅으로 공정 단순화</p></div>
+    <div class="card bar-ice" style="padding:26px 28px"><div style="display:flex;justify-content:space-between;align-items:center"><b style="font-size:18px;color:#FDBA74">Q3 · 저장·안전</b><span class="tag" style="background:#F97316;color:#0F172A;margin:0">ICE 우위</span></div><div class="num mid" style="margin-top:14px;color:#FDBA74">밀도 ×20</div><p style="margin-top:10px;font-size:17px">바퀴 기준 에너지 밀도 · 5분 주유 · 저온 성능 · 열폭주 대응은 과제</p></div>
   </div>
-  <div style="margin-top:34px;border-radius:20px;padding:34px 40px;background:linear-gradient(90deg,rgba(249,115,22,.16),rgba(16,185,129,.16),rgba(6,182,212,.16));border:2px solid #10B981">
+  <div style="display:flex;gap:12px;align-items:center;margin-top:24px;flex-wrap:wrap">
+    <b style="font-size:17px;color:#94A3B8;margin-right:6px">다음 10년의 공학 과제</b>
+    <span class="tag t-bev" style="font-size:16px;margin:0">전고체 배터리 · 밀도↑ 불연</span>
+    <span class="tag t-bev" style="font-size:16px;margin:0">800V+ 초급속 · 열관리</span>
+    <span class="tag t-hyb" style="font-size:16px;margin:0">EREV · 과도기 가교</span>
+    <span class="tag t-ice" style="font-size:16px;margin:0">e-Fuel · 수소 엔진</span>
+  </div>
+  <div style="margin-top:26px;border-radius:20px;padding:30px 40px;background:linear-gradient(90deg,rgba(249,115,22,.16),rgba(16,185,129,.16),rgba(6,182,212,.16));border:2px solid #10B981">
     <div style="font-size:17px;font-weight:800;color:#6EE7B7;margin-bottom:10px">최종 결론</div>
-    <div style="font-size:32px;font-weight:700;line-height:1.45">내연기관에서 전기차로의 전환은 <span class="ice">단절적 교체</span>가 아닌,<br>규제·원가·인프라·안전 신뢰가 균형을 찾아가는 <span class="hyb">점진적 다원화 과정</span>이다.</div>
+    <div style="font-size:30px;font-weight:700;line-height:1.45">전기차는 에너지를 <span class="bev">바꾸고 전달하는</span> 공학에서 이미 앞선다.<br>남은 승부처는 에너지를 <span class="ice">가볍고 빠르고 안전하게 저장하는</span> 배터리 공학이다.</div>
   </div>
-  <div class="pg">15</div><div class="src">출처: IEA Global EV Outlook 2026 · BNEF · KATECH 종합</div>
+  <div class="pg">15</div><div class="src">출처: U.S. DOE / EPA · ICCT · IEA Global EV Outlook 2026 · BNEF 종합</div>
 </section>
 
 <!-- 16 REFERENCES -->
@@ -483,7 +487,7 @@ h1:has(.abbr){line-height:1.42}
   <div style="display:grid;grid-template-columns:1.35fr 1fr;gap:56px;height:100%">
     <div>
       <h2>참고문헌</h2>
-      <p class="sub">공식 통계 · 국제기구 · 표준 · 기업 공시</p>
+      <p class="sub">공학 표준 · 국제기구 · 연구기관</p>
       <ol id="refs" style="margin:0;padding:0;list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:8px 28px;font-size:17px"></ol>
     </div>
     <div style="background:#0F172A;color:#F8FAFC;border-radius:24px;margin:-10px 0 20px;padding:56px 48px;display:flex;flex-direction:column;justify-content:center;position:relative;overflow:hidden">
@@ -628,26 +632,40 @@ s4.forEach((k,i)=>{const x=i*250;
 $('#tr').innerHTML=s;
 }
 
-// slide 11: sales
+// torque curves
 {
-const d=[[2020,3.0,4],[2021,6.6,9],[2022,10.5,14],[2023,13.8,18],[2024,17.3,22],[2025,20.7,25],[2026,23,30]];
-const L=60,R=70,T=60,B=60,W=860-L-R,H=560-T-B,bw=W/d.length;
-const y=v=>T+H-v/25*H,y2=p=>T+H-p/40*H;let s='';
-[0,5,10,15,20,25].forEach(v=>{s+=`<line x1="${L}" y1="${y(v)}" x2="${L+W}" y2="${y(v)}" stroke="#1E293B"/><text x="${L-12}" y="${y(v)+5}" text-anchor="end" font-size="15" fill="#94A3B8" class="n">${v}</text>`});
-[0,10,20,30,40].forEach(p=>{s+=`<text x="${L+W+12}" y="${y2(p)+5}" font-size="15" fill="#6EE7B7" class="n">${p}%</text>`});
-s+=`<text x="${L-12}" y="${T-24}" text-anchor="end" font-size="14" fill="#94A3B8">백만 대</text><text x="${L+W+12}" y="${T-24}" font-size="14" fill="#6EE7B7">신차 비중</text>`;
-d.forEach(([yr,v,p],i)=>{const x=L+i*bw+bw*.18,w=bw*.64,last=i>=5;
- s+=`<rect x="${x}" y="${y(v)}" width="${w}" height="${T+H-y(v)}" rx="4" fill="${BEV}" opacity="${last?1:.5}" ${i==6?'stroke="#F8FAFC" stroke-width="2" stroke-dasharray="6 4"':''}/>
- <text x="${x+w/2}" y="${T+H+28}" text-anchor="middle" font-size="16" class="n" fill="#CBD5E1">${yr}${i==6?'E':''}</text>`;
- if(!last)s+=`<text x="${x+w/2}" y="${y(v)-10}" text-anchor="middle" font-size="16" class="n" fill="#CBD5E1">${v}</text>`;});
-const pts=d.map(([,,p],i)=>[L+i*bw+bw/2,y2(p)]);
-s+=`<polyline points="${pts.map(q=>q.join(',')).join(' ')}" fill="none" stroke="${HYB}" stroke-width="4"/>`;
-pts.forEach(([a,b],i)=>{s+=`<circle cx="${a}" cy="${b}" r="6" fill="${NAVY}" stroke="${HYB}" stroke-width="3"/>`;});
-s+=`<text x="${pts[6][0]}" y="${pts[6][1]-16}" text-anchor="middle" font-size="18" class="n" fill="#6EE7B7">~30%</text>`;
-const b5=[L+5*bw+bw/2,y(20.7)],b6=[L+6*bw+bw/2,y(23)];
-s+=`<rect x="${b5[0]-62}" y="${T-46}" width="124" height="40" rx="8" fill="#F8FAFC"/><text x="${b5[0]}" y="${T-19}" text-anchor="middle" font-size="18" class="n" fill="${NAVY}">2,000만+</text><line x1="${b5[0]}" y1="${T-6}" x2="${b5[0]}" y2="${b5[1]-4}" stroke="#F8FAFC" stroke-width="2"/>`;
-s+=`<text x="${b6[0]}" y="${b6[1]-12}" text-anchor="middle" font-size="18" class="n" fill="#F8FAFC">~2,300만</text>`;
-$('#sales').innerHTML=s;
+const L=70,R=40,T=30,B=70,W=920-L-R,H=560-T-B,X=r=>L+r/16000*W,Y=v=>T+H-v/110*H;let s='';
+[0,25,50,75,100].forEach(v=>{s+=`<line x1="${L}" y1="${Y(v)}" x2="${L+W}" y2="${Y(v)}" stroke="#1E293B"/><text x="${L-12}" y="${Y(v)+5}" text-anchor="end" font-size="15" fill="#94A3B8" class="n">${v}%</text>`});
+[0,4000,8000,12000,16000].forEach(r=>{s+=`<text x="${X(r)}" y="${T+H+28}" text-anchor="middle" font-size="15" fill="#94A3B8" class="n">${r.toLocaleString()}</text>`});
+s+=`<text x="${L+W}" y="${T+H+56}" text-anchor="end" font-size="15" fill="#94A3B8">회전수 (rpm)</text>`;
+s+=`<rect x="${X(800)}" y="${T}" width="${X(6500)-X(800)}" height="${H}" fill="#F97316" opacity=".07"/><text x="${(X(800)+X(6500))/2}" y="${T+H-12}" text-anchor="middle" font-size="15" fill="#FDBA74">엔진 사용 대역 800~6,500 rpm</text>`;
+const base=5000,mT=r=>r<=base?100:100*base/r,mP=r=>r<=base?100*r/base:100;
+const ice=[[800,60],[1500,90],[2000,98],[3000,100],[4000,100],[5000,95],[6000,85],[6500,78]];
+const pmax=Math.max(...ice.map(([r,t])=>r*t));
+const path=pts=>'M'+pts.map(([a,b])=>`${X(a).toFixed(1)} ${Y(b).toFixed(1)}`).join('L');
+const mt=[],mp=[];for(let r=0;r<=16000;r+=250){mt.push([r,mT(r)]);mp.push([r,mP(r)])}
+s+=`<path d="${path(mp)}" fill="none" stroke="#06B6D4" stroke-width="3" stroke-dasharray="8 6"/>`;
+s+=`<path d="${path(ice.map(([r,t])=>[r,r*t/pmax*100]))}" fill="none" stroke="#F97316" stroke-width="3" stroke-dasharray="8 6"/>`;
+s+=`<path d="${path(mt)}" fill="none" stroke="#06B6D4" stroke-width="6" stroke-linejoin="round"/>`;
+s+=`<path d="${path(ice)}" fill="none" stroke="#F97316" stroke-width="6" stroke-linejoin="round"/>`;
+s+=`<circle cx="${X(0)}" cy="${Y(100)}" r="8" fill="#06B6D4"/><text x="${X(0)+14}" y="${Y(100)-14}" font-size="17" font-weight="800" fill="#67E8F9">0 rpm부터 최대 토크</text>`;
+s+=`<text x="${X(16000)}" y="${Y(mT(16000))-12}" text-anchor="end" font-size="16" font-weight="800" fill="#67E8F9">모터 토크</text>`;
+s+=`<text x="${X(16000)}" y="${Y(100)+24}" text-anchor="end" font-size="16" fill="#67E8F9">모터 출력 (점선)</text>`;
+s+=`<text x="${X(2200)}" y="${Y(72)}" font-size="16" font-weight="800" fill="#FDBA74">엔진 토크</text>`;
+s+=`<text x="${X(4300)}" y="${Y(52)}" font-size="16" fill="#FDBA74">엔진 출력 (점선)</text>`;
+$('#tq').innerHTML=s;
+}
+
+// thermal band
+{
+const L=60,W=1340,X=t=>L+(t+30)/130*W;let s='';
+const z=[[-30,0,'#3B82F6','출력·충전 제한'],[0,15,'#67E8F9','효율 저하'],[15,35,'#10B981','최적'],[35,45,'#FDE047','주의'],[45,60,'#F97316','열화 가속'],[60,100,'#EF4444','열폭주 위험 ↑']];
+z.forEach(([a,b,c,l])=>{s+=`<rect x="${X(a)}" y="40" width="${X(b)-X(a)}" height="64" fill="${c}" opacity="${a==15?1:.75}"/><text x="${(X(a)+X(b))/2}" y="80" text-anchor="middle" font-size="${a==15?20:16}" font-weight="800" fill="#0F172A">${l}</text>`});
+[-30,-20,-10,0,10,20,30,40,50,60,70,80,90,100].forEach(t=>{s+=`<line x1="${X(t)}" y1="104" x2="${X(t)}" y2="112" stroke="#94A3B8"/><text x="${X(t)}" y="132" text-anchor="middle" font-size="15" fill="#94A3B8" class="n">${t}℃</text>`});
+s+=`<text x="${L}" y="26" font-size="16" font-weight="800" fill="#67E8F9">배터리</text>`;
+s+=`<line x1="${X(90)}" y1="150" x2="${X(90)}" y2="190" stroke="#F97316" stroke-width="4"/><circle cx="${X(90)}" cy="150" r="7" fill="#F97316"/><text x="${X(90)}" y="216" text-anchor="end" font-size="17" font-weight="800" fill="#FDBA74">엔진 냉각수 ~90℃ · 일부러 뜨겁게 운전</text>`;
+s+=`<path d="M${X(15)} 150 L${X(15)} 170 L${X(35)} 170 L${X(35)} 150" fill="none" stroke="#10B981" stroke-width="3"/><text x="${(X(15)+X(35))/2}" y="196" text-anchor="middle" font-size="17" font-weight="800" fill="#6EE7B7">냉각·가열로 이 구간을 유지</text>`;
+$('#th').innerHTML=s;
 }
 
 // slide 12: mixed line
@@ -655,43 +673,29 @@ $('#sales').innerHTML=s;
 seq.forEach((c,i)=>{const x=10+i*94;s+=`<g transform="translate(${x},14)"><path d="M0 40 Q4 18 22 16 L34 4 H58 L72 18 Q80 22 80 40 Z" fill="${c}"/><circle cx="18" cy="42" r="8" fill="#0F172A"/><circle cx="62" cy="42" r="8" fill="#0F172A"/><text x="40" y="84" text-anchor="middle" font-size="14" font-weight="800" fill="${c}">${lab[c]}</text></g>`});
 $('#mix').innerHTML=s;}
 
-// slide 13: OEM cards
-{
-const o=[
- {n:'현대차 · 기아',m:[30,40,30],h:'투트랙 전략',p:['보급형 소형 EV(EV3 등) 풀라인업','북미 등 수요 둔화 지역 <b class="hyb">HEV 대폭 증설</b>','E-GMP · 800V 기술 우위'],c:HYB},
- {n:'테슬라',m:[0,0,100],h:'원가 + 소프트웨어',p:['Model 3·Y <b class="bev">원가 극대화</b>','자율주행 FSD · 로보택시','에너지 저장장치(ESS) 확장'],c:BEV},
- {n:'BYD',m:[0,45,55],h:'수직 계열화 가격 공세',p:['2022년 내연기관 단종','BEV · PHEV 집중','자체 <b class="bev">LFP 블레이드</b> 배터리'],c:BEV},
- {n:'벤츠 · 폭스바겐 · 토요타',m:[30,45,25],h:'속도 조절 · 수익 방어',p:['2030년 100% EV 목표 <b class="ice">조정</b>','PHEV · HEV 병행','토요타: 멀티 패스웨이'],c:ICE}];
-$('#oem').innerHTML=o.map(k=>`<div class="card" style="border-top:6px solid ${k.c};display:flex;flex-direction:column;gap:14px;height:560px">
- <h3 style="font-size:28px">${k.n}</h3><div style="font-size:18px;font-weight:800;color:${k.c==ICE?'#FDBA74':k.c==HYB?'#6EE7B7':'#67E8F9'}">${k.h}</div>
- <div><div style="display:flex;height:22px;border-radius:6px;overflow:hidden;background:#0F172A">${k.m.map((v,i)=>v?`<div style="flex:${v};background:${[ICE,HYB,BEV][i]}"></div>`:'').join('')}</div>
- <div style="display:flex;justify-content:space-between;font-size:13px;color:#94A3B8;margin-top:6px"><span>ICE</span><span>HEV/PHEV</span><span>BEV</span></div></div>
- <ul class="k">${k.p.map(t=>`<li>${t}</li>`).join('')}</ul></div>`).join('');
-}
-
 // slide 16: refs
 {
-const r=['IEA — Global EV Outlook 2026','IEA — Global Critical Minerals Outlook','ICCT — Global LCA of Passenger Cars','European Commission — CO₂ Standards for Cars','SAE International — J3400 · Powertrain','U.S. DOE / EPA — AFDC · fueleconomy.gov','ISO 26262 — Functional Safety','BloombergNEF — EV & Battery Outlook','대한민국 소방청 — 국가화재정보시스템','국토교통부 — 전기차 화재 안전대책','산업통상자원부 — 자동차 산업 동향','한국자동차연구원(KATECH)','한국자동차모빌리티산업협회(KAMA)','산업연구원(KIET)','한국교통안전공단(TS)','완성차 기업 공식 IR 보고서'];
+const r=['SAE International — Powertrain · J3400','U.S. DOE / EPA — AFDC · fueleconomy.gov','U.S. DOE — Vehicle Technologies Office','ISO 26262 — Functional Safety','IEA — Global EV Outlook 2026','IEA — Global Critical Minerals Outlook','ICCT — Global LCA of Passenger Cars','BloombergNEF — Battery Outlook','CharIN — Combined Charging System (CCS)','현대자동차그룹 — E-GMP 기술 자료','대한민국 소방청 — 국가화재정보시스템','국토교통부 — 전기차 화재 안전대책','한국자동차연구원(KATECH)','산업연구원(KIET)'];
 $('#refs').innerHTML=r.map((t,i)=>`<li style="display:flex;gap:12px;padding:8px 0;border-bottom:1px solid #E2E8F0"><span class="num" style="color:${[ICE,HYB,BEV][i%3]};width:26px;flex:none">${String(i+1).padStart(2,'0')}</span><span>${t}</span></li>`).join('');
 }
 
 // per-slide glossary strips
 {
 const G={
-2:[['파워트레인','엔진·모터 등 동력을 만들어 바퀴까지 전하는 장치 전체'],['PHEV','충전 플러그가 있는 하이브리드'],['캐즘','신기술이 대중화 직전 수요가 정체되는 구간']],
+2:[['파워트레인','엔진·모터 등 동력을 만들어 바퀴까지 전하는 장치 전체'],['효율','들어간 에너지 중 쓸모 있는 일로 바뀐 비율'],['에너지 밀도','같은 무게(1kg)에 담는 에너지 양']],
 3:[['행정(Stroke)','피스톤이 한 번 오르거나 내려가는 동작'],['크랭크축','피스톤의 직선운동을 회전운동으로 바꾸는 축']],
 4:[['인버터','배터리 직류(DC)를 모터용 교류(AC)로 바꾸는 장치'],['감속기','모터의 빠른 회전을 줄여 힘(토크)을 키움'],['RPM','분당 회전수']],
 5:[['차동 기어','커브에서 좌우 바퀴 회전 차이를 흡수'],['ECU','차량 각 부분을 제어하는 컴퓨터'],['ISO 26262','자동차 전자장치 기능안전 국제표준']],
 6:[['GDI','연료를 실린더에 직접 분사'],['SCR','요소수로 질소산화물 저감'],['회생제동','감속 때 모터로 발전해 충전'],['V2L','차 전기를 외부 가전에 공급'],['OTA · SDV','무선 업데이트 · 소프트웨어 중심 차']],
-7:[['Wh/kg','같은 무게에 담는 전기량(에너지 밀도)'],['NCM · LFP','삼원계(고밀도) · 리튬인산철(저가·안전)'],['전고체','액체 대신 고체 전해질'],['NACS · CCS','충전 커넥터 규격']],
-8:[['LCA','제조부터 폐차까지 전 과정 평가'],['CO₂eq','온실가스를 CO₂ 양으로 환산한 값'],['전력믹스','석탄·가스·재생에너지 등 발전원 구성']],
-9:[['TCO','총소유비용: 구매가 + 연료·정비·보험'],['완속 충전','가정·심야용 저출력 충전(저렴)'],['V2L','차 전기를 외부 가전에 공급']],
-10:[['열폭주','셀 과열이 연쇄적으로 번지는 배터리 화재'],['BMS','배터리 온도·전압을 감시하는 관리 시스템'],['질식소화포','차 전체를 덮어 산소를 차단하는 덮개']],
-11:[['BEV+PHEV','순수 전기차 + 플러그인 하이브리드'],['NEV','중국의 신에너지차(BEV·PHEV 등)'],['세액공제','구매자 세금을 깎아 주는 보조금']],
-12:[['기가캐스팅','차체 하부를 거대한 틀로 한 번에 주조'],['혼류 생산','한 라인에서 ICE·HEV·BEV를 함께 생산']],
-13:[['FSD','테슬라 자율주행 소프트웨어'],['ESS','대용량 에너지 저장장치'],['수직 계열화','원료~배터리~완성차를 한 회사가 생산']],
-14:[['EREV','엔진은 발전만 하고 바퀴는 모터가 구동'],['e-Fuel','재생 전력으로 만든 합성 연료'],['핵심 광물','리튬·니켈·코발트 등 배터리 원료']],
-15:[['SDV','소프트웨어로 기능이 정의·업데이트되는 차'],['전력반도체','전기의 흐름을 제어하는 반도체'],['가격 동등성','전기차 값이 같은 급 내연기관차와 같아지는 시점']]};
+7:[['토크','바퀴를 돌리는 힘 (N·m)'],['출력','토크 × 회전수, 일을 하는 빠르기 (kW)'],['rpm','분당 회전수']],
+8:[['Wh/kg','1kg에 담기는 에너지 (와트시)'],['셀 · 팩','배터리 최소 단위 · 셀을 묶어 차에 싣는 완성품'],['변환 효율','연료 에너지 중 바퀴까지 가는 비율']],
+9:[['NCM · LFP','삼원계(고밀도) · 리튬인산철(저가·안전)'],['전고체','액체 대신 고체 전해질'],['CTP','Cell to Pack, 모듈 없이 셀을 팩에 직접 탑재']],
+10:[['kW','1초에 전달되는 에너지 (전력)'],['P = V × I','전력 = 전압 × 전류'],['I²R','전류 제곱에 비례하는 저항 발열'],['NACS · CCS','충전 커넥터 규격']],
+11:[['COP','투입 전력 대비 얻는 열의 배수'],['히트펌프','주변 열을 끌어와 난방하는 장치'],['프리컨디셔닝','충전·주행 전에 배터리 온도를 미리 맞춤']],
+12:[['열폭주','셀 과열이 연쇄적으로 번지는 배터리 화재'],['BMS','배터리 온도·전압을 감시하는 관리 시스템'],['질식소화포','차 전체를 덮어 산소를 차단하는 덮개']],
+13:[['기가캐스팅','차체 하부를 거대한 틀로 한 번에 주조'],['다이캐스팅','녹인 금속을 금형에 압력으로 부어 성형'],['혼류 생산','한 라인에서 ICE·HEV·BEV를 함께 생산']],
+14:[['LCA','제조부터 폐차까지 전 과정 평가'],['CO₂eq','온실가스를 CO₂ 양으로 환산한 값'],['전력믹스','석탄·가스·재생에너지 등 발전원 구성']],
+15:[['EREV','엔진은 발전만 하고 바퀴는 모터가 구동'],['e-Fuel','재생 전력으로 만든 합성 연료'],['전고체','불에 잘 안 타는 고체 전해질 배터리']]};
 document.querySelectorAll('.slide').forEach((sec,i)=>{const g=G[i+1];if(!g)return;
  sec.insertAdjacentHTML('beforeend','<div class="gl"><span class="gk">용어</span>'+g.map(([t,d])=>`<span><b>${t}</b> ${d}</span>`).join('')+'</div>');});
 }
