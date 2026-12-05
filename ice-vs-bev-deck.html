@@ -270,7 +270,7 @@ h1:has(.abbr){line-height:1.42}
         <tr><td><b>① 운동 변환</b></td><td>다단계 <b class="ice">직선 → 회전</b><br><span style="font-size:15px;color:#94A3B8">피스톤 · 커넥팅로드 · 크랭크축</span></td><td><b class="bev">직접 회전</b><br><span style="font-size:15px;color:#94A3B8">모터 축이 곧 회전 출력</span></td></tr>
         <tr><td><b>② 동력 연속성</b></td><td><b class="ice">간헐적 폭발</b> · 다기통·플라이휠로 평활화</td><td><b class="bev">연속 토크</b> · 전자기력 회전</td></tr>
         <tr><td><b>③ 변속기</b></td><td><span class="num ice" style="font-size:30px">6~10</span>단 다단 변속기</td><td><span class="num bev" style="font-size:30px">1</span>단 감속기</td></tr>
-        <tr><td><b>④ 4륜구동</b></td><td>기계식 <b class="ice">프로펠러 샤프트</b></td><td>앞·뒤 <b class="bev">듀얼 모터</b> 독립 제어</td></tr>
+        <tr><td><b>④ 4륜구동</b></td><td>트랜스퍼 케이스 · <b class="ice">프로펠러 샤프트</b><br><span style="font-size:15px;color:#94A3B8">기계적 분배</span></td><td>앞·뒤 <b class="bev">듀얼 모터</b><br><span style="font-size:15px;color:#94A3B8">전기적 독립 제어</span></td></tr>
       </tbody>
     </table>
     <div style="display:flex;flex-direction:column;gap:16px">
@@ -374,7 +374,7 @@ h1:has(.abbr){line-height:1.42}
     <div>
       <div style="font-size:17px;font-weight:800;color:#475569">① 연료 자체의 에너지</div>
       <div style="display:grid;grid-template-columns:160px 1fr 120px;gap:14px;align-items:center;margin:8px 0"><b style="font-size:18px;color:#F97316">휘발유</b><div style="height:32px;background:#E2E8F0;border-radius:6px;position:relative"><div style="position:absolute;left:0;top:0;bottom:0;width:max(100%,6px);background:#F97316;border-radius:6px"></div></div><span class="num" style="font-size:24px;white-space:nowrap">~12,000</span></div><div style="display:grid;grid-template-columns:160px 1fr 120px;gap:14px;align-items:center;margin:8px 0"><b style="font-size:18px;color:#0E7490">배터리 팩</b><div style="height:32px;background:#E2E8F0;border-radius:6px;position:relative"><div style="position:absolute;left:0;top:0;bottom:0;width:max(1.4166666666666667%,6px);background:#0E7490;border-radius:6px"></div></div><span class="num" style="font-size:24px;white-space:nowrap">~170</span></div>
-      <div style="font-size:17px;font-weight:800;color:#475569;margin-top:16px">② 바퀴에 전달되는 에너지 (변환 효율 반영)</div>
+      <div style="font-size:17px;font-weight:800;color:#475569;margin-top:16px">② 바퀴에 전달되는 에너지 (변환 효율 반영) → <span class="ice">약 20배 차이</span></div>
       <div style="display:grid;grid-template-columns:160px 1fr 120px;gap:14px;align-items:center;margin:8px 0"><b style="font-size:18px;color:#F97316">휘발유 × 25%</b><div style="height:32px;background:#E2E8F0;border-radius:6px;position:relative"><div style="position:absolute;left:0;top:0;bottom:0;width:max(25%,6px);background:#F97316;border-radius:6px"></div></div><span class="num" style="font-size:24px;white-space:nowrap">~3,000</span></div><div style="display:grid;grid-template-columns:160px 1fr 120px;gap:14px;align-items:center;margin:8px 0"><b style="font-size:18px;color:#0E7490">배터리 × 90%</b><div style="height:32px;background:#E2E8F0;border-radius:6px;position:relative"><div style="position:absolute;left:0;top:0;bottom:0;width:max(1.25%,6px);background:#0E7490;border-radius:6px"></div></div><span class="num" style="font-size:24px;white-space:nowrap">~150</span></div>
     </div>
     <div class="card" style="background:#0F172A;color:#F8FAFC;border:0">
@@ -490,10 +490,10 @@ h1:has(.abbr){line-height:1.42}
   <div style="display:grid;grid-template-columns:960px 1fr;gap:36px">
     <svg id="amap" width="960" height="580" viewBox="0 0 960 580"></svg>
     <div style="display:flex;flex-direction:column;gap:14px">
-      <div class="card bar-bev" style="padding:18px 22px"><h3 class="bev" style="font-size:21px">전기차가 맞는 곳</h3><p style="font-size:16px">짧고 예측 가능한 주행 · 정해진 곳에서 충전 · 잦은 정차(회생제동)</p></div>
+      <div class="card bar-bev" style="padding:18px 22px"><h3 class="bev" style="font-size:21px">전기차가 맞는 곳</h3><p style="font-size:16px">짧고 예측 가능한 주행 · 정해진 곳에서 충전 · 잦은 정차(회생제동)<br><span style="font-size:15px;color:#475569">도심 승용 · 시내버스 · 택시 · 배송 밴 · 실내 물류</span></p></div>
       <div class="card bar-hyb" style="padding:18px 22px"><h3 class="hyb" style="font-size:21px">과도기 (HEV · PHEV · EREV)</h3><p style="font-size:16px">장거리 승용 · 충전망이 아직 부족한 지역<br><span style="font-size:15px;color:#475569">HEV 작동: 출발·저속 모터 → 가속 엔진+모터 분배 → 오르막 동시 구동</span></p></div>
       <div class="card bar-ice" style="padding:18px 22px"><h3 class="ice" style="font-size:21px">내연기관이 맞는 곳</h3>
-        <ul class="k" style="color:#F97316;margin-top:4px"><li style="font-size:16px;padding:3px 0 3px 20px"><span style="color:#0F172A"><b>장거리 대형 트럭</b> ← 무게 · 충전 시간</span></li><li style="font-size:16px;padding:3px 0 3px 20px"><span style="color:#0F172A"><b>건설 · 광산 · 농기계</b> ← 무게 · 인프라</span></li><li style="font-size:16px;padding:3px 0 3px 20px"><span style="color:#0F172A"><b>군용 · 재난</b> ← 인프라 · 보급</span></li><li style="font-size:16px;padding:3px 0 3px 20px"><span style="color:#0F172A"><b>극한 지역</b> ← 저온 · 인프라</span></li></ul></div>
+        <ul class="k" style="color:#F97316;margin-top:4px"><li style="font-size:16px;padding:3px 0 3px 20px"><span style="color:#0F172A"><b>장거리 대형 트럭</b> ← 무게(10p) · 충전 시간(12p)</span></li><li style="font-size:16px;padding:3px 0 3px 20px"><span style="color:#0F172A"><b>건설 · 광산 · 농기계</b> ← 무게(10p) · 인프라</span></li><li style="font-size:16px;padding:3px 0 3px 20px"><span style="color:#0F172A"><b>군용 · 재난</b> ← 인프라 · 보급</span></li><li style="font-size:16px;padding:3px 0 3px 20px"><span style="color:#0F172A"><b>극한 지역</b> ← 저온(11p) · 인프라</span></li></ul></div>
     </div>
   </div>
   <div class="pg">14</div><div class="src">출처: IEA Global EV Outlook 2026 · ICCT · 한국자동차연구원(KATECH) 종합</div>
@@ -700,7 +700,7 @@ s+=`<defs><linearGradient id="ag" x1="0" y1="0" x2="1" y2="1"><stop offset="0" s
 s+=`<rect x="${L}" y="${T}" width="${W}" height="${H}" rx="14" fill="url(#ag)" stroke="#CBD5E1"/>`;
 s+=`<text x="${X(.03)}" y="${Y(.07)}" font-size="20" font-weight="900" fill="#0E7490">전기차 영역</text><text x="${X(.97)}" y="${Y(.95)}" text-anchor="end" font-size="20" font-weight="900" fill="#C2410C">내연기관 영역</text>`;
 s+=`<line x1="${X(.18)}" y1="${Y(1)}" x2="${X(1)}" y2="${Y(.12)}" stroke="#10B981" stroke-width="3" stroke-dasharray="10 8"/><text x="${X(.74)}" y="${Y(.33)}" font-size="16" font-weight="800" fill="#047857" transform="rotate(-30 ${X(.74)} ${Y(.33)})">과도기 경계</text>`;
-const P=[['도심 승용',.12,.22,'#06B6D4'],['시내버스',.3,.14,'#06B6D4'],['택시',.2,.36,'#06B6D4'],['배송 밴',.36,.3,'#06B6D4'],['장거리 승용',.52,.5,'#10B981'],['장거리 대형 트럭',.86,.4,'#F97316'],['건설 · 광산',.72,.78,'#F97316'],['군용 · 재난',.5,.86,'#F97316'],['극한 지역',.3,.88,'#F97316']];
+const P=[['도심 승용',.12,.22,'#06B6D4'],['시내버스',.3,.14,'#06B6D4'],['택시',.2,.36,'#06B6D4'],['배송 밴',.36,.3,'#06B6D4'],['실내 물류',.06,.5,'#06B6D4'],['장거리 승용',.52,.5,'#10B981'],['장거리 대형 트럭',.86,.4,'#F97316'],['건설 · 광산',.72,.78,'#F97316'],['군용 · 재난',.5,.86,'#F97316'],['극한 지역',.3,.88,'#F97316']];
 P.forEach(([t,x,y,c])=>{s+=`<circle cx="${X(x)}" cy="${Y(y)}" r="11" fill="${c}" stroke="#fff" stroke-width="3"/><text x="${X(x)+18}" y="${Y(y)+6}" font-size="18" font-weight="800" fill="#0F172A" style="paint-order:stroke;stroke:#F8FAFC;stroke-width:5px">${t}</text>`});
 s+=`<text x="${L+W}" y="${T+H+34}" text-anchor="end" font-size="16" fill="#475569" font-weight="700">하루 주행거리 · 적재 하중 →</text>`;
 s+=`<text x="${L-20}" y="${T}" font-size="16" fill="#475569" font-weight="700" transform="rotate(-90 ${L-20} ${T})" text-anchor="end">충전 인프라 좋음 ↑</text>`;
